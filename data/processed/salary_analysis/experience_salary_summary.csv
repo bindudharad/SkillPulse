@@ -1,0 +1,6 @@
+experience_band,total_jobs,disclosed_jobs,p25_salary_lpa,median_salary_lpa,p75_salary_lpa,mean_salary_lpa,disclosure_rate_pct
+3-5 yrs (Mid),15089,2610,5.5,10.0,15.0,11.42,17.3
+0-2 yrs (Fresher/Junior),6556,1858,2.62,3.5,5.0,4.46,28.34
+6-8 yrs (Senior),6447,1346,12.5,18.75,22.5,18.29,20.88
+9-12 yrs (Lead),2448,476,15.5,25.0,27.5,23.95,19.44
+13+ yrs (Principal/Arch),1898,86,17.5,30.0,37.5,32.42,4.53

@@ -1,0 +1,6 @@
+cluster_id,skill_count,avg_job_count,avg_demand_pct,avg_role_breadth,avg_role_coverage_pct,avg_city_breadth,avg_city_coverage_pct,skills_with_reliable_salary,median_salary_lpa,avg_min_experience,avg_fresher_share_pct,avg_remote_hybrid_share_pct,representative_skills,cluster_label
+0,216,66.88,0.206,6.44,33.92,12.96,4.26,190,18.0,5.98,8.88,32.5,"boot, airflow, generative ai, stack, data integration, pytorch",Higher-Compensation Specialized Skills
+1,242,272.39,0.84,12.43,65.44,22.55,7.42,213,12.75,5.24,18.75,12.24,"hibernate, automation testing, artificial intelligence, application design, development methodologies, Visual Studio .NET",Cross-Role Generalist Skills
+2,637,51.18,0.158,5.75,30.26,10.81,3.56,276,7.5,5.38,18.34,6.31,"sap abap development, automation framework, application lifecycle management, sap s hana, salesforce lightning, sap fi",Domain-Specific / Narrower-Scope Skills (Cluster 2)
+3,35,1641.2,5.059,16.11,84.81,52.17,17.16,35,15.5,5.6,15.11,15.16,"Python (computer programming), Java (computer programming), CSS, SQL, C#, JavaScript",Core Broad-Market Skills
+4,220,65.02,0.2,4.35,22.92,21.24,6.99,205,4.0,3.08,51.49,6.88,"English, mechanical engineering, design engineering, electrical engineering, programmable logic controller, civil engineering",Entry-Level Accessible Skills

@@ -1,0 +1,11 @@
+# SkillPulse — Academic Abstract & Keywords
+
+## Abstract
+
+Rapid shifts in India's technology labour market make evidence-based skill planning essential for students, educators, and hiring analysts. However, public job-posting datasets frequently contain duplicate skill mentions, recruiter personally identifiable information (PII), unstandardized city names, sparse salary disclosures, and insufficient time-series depth for forecasting. **SkillPulse** is an end-to-end Data Science, Natural Language Processing (NLP), Machine Learning (ML), and Full-Stack Analytics platform engineered to analyze Indian technology job-market demand with strict data governance and methodological transparency.
+
+Built over `32,438` cleaned Indian technology postings spanning `19` role categories and `304` geocoded cities, SkillPulse preserves `166` raw source files untouched (`39/39` canonical SHA-256 hashes verified), redacts `6,662` email addresses and `11,172` Indian mobile numbers (`0` PII across all `19` API routes), deduplicates `241,109` raw links into `239,262` unique `(job_id, canonical_skill_id)` pairs, and normalizes `18,468` canonical skills using deterministic rule-based phrase matching and the European Commission's ESCO v1.1.1 taxonomy (`23.41%` direct match). Across `1,350` eligible skills (`job_count >= 25`) and `8` engineered market features, a persisted `scikit-learn` **K-Means Clustering Pipeline** (`SimpleImputer -> StandardScaler -> KMeans`, $K = 5$) identifies five distinct cross-sectional skill segments with **Silhouette Score = `0.2549`**, **Calinski-Harabasz = `391.18`**, **Davies-Bouldin = `1.2431`**, **Inertia = `4,992.21`**, and **Multi-Seed Stability Mean ARI = `0.9755`**. A modular Flask REST API (`19` endpoints) powers a responsive light-neumorphic React 18 + Vite 5 dashboard verified across `10/10` viewports (`320×640` to `1920×1080`) and `17/17` automated tests, while honestly gating SARIMAX time-series forecasting due to the availability of only two Jobspiq snapshots (`2026-10-18`, `2026-11-01`).
+
+## Keywords
+
+`Skill Demand Analysis`, `Indian Technology Job Market`, `K-Means Clustering`, `ESCO v1.1.1 Taxonomy`, `Rule-Based NLP`, `PII Redaction`, `Data Governance`, `Flask REST API`, `React Analytics Dashboard`, `Forecasting Readiness`

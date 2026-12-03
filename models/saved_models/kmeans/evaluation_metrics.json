@@ -1,0 +1,121 @@
+{
+  "eligible_skills_clustered": 1350,
+  "min_job_count_threshold": 25,
+  "features_used": [
+    "log_job_count",
+    "demand_pct",
+    "role_breadth",
+    "city_breadth",
+    "median_salary_lpa",
+    "mean_min_experience",
+    "fresher_share_pct",
+    "remote_hybrid_share_pct"
+  ],
+  "k_evaluation": [
+    {
+      "k": 2,
+      "inertia": 8413.71,
+      "silhouette_score": 0.3274
+    },
+    {
+      "k": 3,
+      "inertia": 6688.27,
+      "silhouette_score": 0.246
+    },
+    {
+      "k": 4,
+      "inertia": 5812.52,
+      "silhouette_score": 0.2385
+    },
+    {
+      "k": 5,
+      "inertia": 4999.59,
+      "silhouette_score": 0.2525
+    },
+    {
+      "k": 6,
+      "inertia": 4570.92,
+      "silhouette_score": 0.2135
+    },
+    {
+      "k": 7,
+      "inertia": 4218.98,
+      "silhouette_score": 0.212
+    },
+    {
+      "k": 8,
+      "inertia": 3913.3,
+      "silhouette_score": 0.2116
+    }
+  ],
+  "selected_k": 5,
+  "selected_silhouette_score": 0.2525,
+  "selected_inertia": 4999.59,
+  "centroids": [
+    {
+      "cluster_id": 0,
+      "skill_count": 215,
+      "avg_job_count": 66.47,
+      "demand_pct": 0.2,
+      "role_breadth": 6.41,
+      "city_breadth": 15.11,
+      "median_salary_lpa": 18.0,
+      "mean_min_experience": 5.98,
+      "fresher_share_pct": 8.88,
+      "remote_hybrid_share_pct": 32.44,
+      "cluster_label": "High-Compensation Specialist Skills"
+    },
+    {
+      "cluster_id": 1,
+      "skill_count": 245,
+      "avg_job_count": 269.38,
+      "demand_pct": 0.83,
+      "role_breadth": 12.41,
+      "city_breadth": 25.71,
+      "median_salary_lpa": 13.0,
+      "mean_min_experience": 5.26,
+      "fresher_share_pct": 18.41,
+      "remote_hybrid_share_pct": 12.38,
+      "cluster_label": "Widely Used Cross-Role Skills"
+    },
+    {
+      "cluster_id": 2,
+      "skill_count": 229,
+      "avg_job_count": 65.76,
+      "demand_pct": 0.2,
+      "role_breadth": 4.43,
+      "city_breadth": 24.44,
+      "median_salary_lpa": 4.0,
+      "mean_min_experience": 3.1,
+      "fresher_share_pct": 50.84,
+      "remote_hybrid_share_pct": 6.85,
+      "cluster_label": "Entry-Level & Fresher-Accessible Skills"
+    },
+    {
+      "cluster_id": 3,
+      "skill_count": 35,
+      "avg_job_count": 1641.2,
+      "demand_pct": 5.06,
+      "role_breadth": 16.11,
+      "city_breadth": 66.06,
+      "median_salary_lpa": 15.5,
+      "mean_min_experience": 5.6,
+      "fresher_share_pct": 15.11,
+      "remote_hybrid_share_pct": 15.16,
+      "cluster_label": "Core High-Demand Skills"
+    },
+    {
+      "cluster_id": 4,
+      "skill_count": 626,
+      "avg_job_count": 51.0,
+      "demand_pct": 0.16,
+      "role_breadth": 5.73,
+      "city_breadth": 11.75,
+      "median_salary_lpa": 7.5,
+      "mean_min_experience": 5.4,
+      "fresher_share_pct": 18.21,
+      "remote_hybrid_share_pct": 6.29,
+      "cluster_label": "Specialized / Niche Skills (Group 5)"
+    }
+  ]
+}

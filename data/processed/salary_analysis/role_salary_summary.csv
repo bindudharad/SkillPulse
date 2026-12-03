@@ -1,0 +1,20 @@
+role_category,total_jobs,disclosed_jobs,p25_salary_lpa,median_salary_lpa,p75_salary_lpa,mean_salary_lpa,disclosure_rate_pct
+Software Engineer,16676,3174,3.75,5.88,13.0,9.43,19.03
+Technical Lead / Architect,2827,431,9.75,25.0,27.5,21.03,15.25
+QA / Test Engineer,2035,476,3.62,6.5,12.0,9.03,23.39
+Other Tech,1711,360,4.75,10.0,19.12,13.97,21.04
+Full Stack Developer,1700,413,11.1,16.5,20.0,15.86,24.29
+Data Engineer,1300,358,15.0,19.25,20.0,18.28,27.54
+DevOps / Cloud Engineer,1083,186,11.31,15.0,21.44,16.7,17.17
+IT Support / Sysadmin,839,170,2.62,4.0,6.57,5.84,20.26
+ML / AI Engineer,702,83,11.0,17.5,32.5,20.95,11.82
+Security Engineer,623,84,6.0,11.0,17.12,13.68,13.48
+Backend Developer,559,163,2.25,12.0,20.0,13.06,29.16
+Frontend Developer,496,118,6.5,11.75,19.75,14.67,23.79
+Business Analyst,493,85,7.2,11.5,18.0,12.76,17.24
+Data Analyst,380,91,5.94,11.0,18.75,12.45,23.95
+Mobile Developer,351,93,3.9,7.0,11.5,9.12,26.5
+Data Scientist,332,49,14.0,17.0,22.5,19.39,14.76
+Database Administrator,197,37,9.25,13.5,19.25,14.25,18.78
+AI Trainer / Data Labeler,89,0,,,,,0.0
+Product Manager,45,5,12.5,16.0,27.5,19.7,11.11

@@ -1,0 +1,488 @@
+role,skill,job_count,total_role_jobs,demand_percentage
+Software Engineer,CSS,2681,16676,16.08
+Software Engineer,Python (computer programming),1996,16676,11.97
+Software Engineer,C#,1923,16676,11.53
+Software Engineer,Java (computer programming),1834,16676,11.0
+Software Engineer,sap,1615,16676,9.68
+Software Engineer,SQL,1434,16676,8.6
+Software Engineer,JavaScript,1421,16676,8.52
+Software Engineer,restful api,1368,16676,8.2
+Software Engineer,C++,1070,16676,6.42
+Software Engineer,web services,939,16676,5.63
+Software Engineer,ICT project management methodologies,906,16676,5.43
+Software Engineer,spring boot,821,16676,4.92
+Software Engineer,project management,815,16676,4.89
+Software Engineer,microservices,798,16676,4.79
+Software Engineer,oracle,791,16676,4.74
+Software Engineer,ci/cd,742,16676,4.45
+Software Engineer,html,697,16676,4.18
+Software Engineer,hibernate,677,16676,4.06
+Software Engineer,aws,604,16676,3.62
+Software Engineer,software testing,576,16676,3.45
+Software Engineer,tools for software configuration management,516,16676,3.09
+Software Engineer,microsoft azure,513,16676,3.08
+Software Engineer,networking,510,16676,3.06
+Software Engineer,react,475,16676,2.85
+Software Engineer,kubernetes,470,16676,2.82
+Software Engineer,statistics,342,16676,2.05
+Software Engineer,Angular,289,16676,1.73
+Software Engineer,DevOps,246,16676,1.48
+Software Engineer,machine learning,221,16676,1.33
+Software Engineer,automation testing,144,16676,0.86
+Technical Lead / Architect,project management,490,2827,17.33
+Technical Lead / Architect,Python (computer programming),356,2827,12.59
+Technical Lead / Architect,Java (computer programming),352,2827,12.45
+Technical Lead / Architect,C#,350,2827,12.38
+Technical Lead / Architect,ICT project management methodologies,218,2827,7.71
+Technical Lead / Architect,aws,193,2827,6.83
+Technical Lead / Architect,microservices,186,2827,6.58
+Technical Lead / Architect,sap,176,2827,6.23
+Technical Lead / Architect,oracle,173,2827,6.12
+Technical Lead / Architect,SQL,169,2827,5.98
+Technical Lead / Architect,microsoft azure,168,2827,5.94
+Technical Lead / Architect,web services,160,2827,5.66
+Technical Lead / Architect,C++,151,2827,5.34
+Technical Lead / Architect,kubernetes,147,2827,5.2
+Technical Lead / Architect,ci/cd,144,2827,5.09
+Technical Lead / Architect,CSS,139,2827,4.92
+Technical Lead / Architect,restful api,110,2827,3.89
+Technical Lead / Architect,JavaScript,104,2827,3.68
+Technical Lead / Architect,DevOps,101,2827,3.57
+Technical Lead / Architect,machine learning,94,2827,3.33
+Technical Lead / Architect,spring boot,91,2827,3.22
+Technical Lead / Architect,statistics,79,2827,2.79
+Technical Lead / Architect,networking,74,2827,2.62
+Technical Lead / Architect,react,69,2827,2.44
+Technical Lead / Architect,hibernate,62,2827,2.19
+Technical Lead / Architect,html,46,2827,1.63
+Technical Lead / Architect,software testing,45,2827,1.59
+Technical Lead / Architect,Angular,40,2827,1.41
+Technical Lead / Architect,tools for software configuration management,39,2827,1.38
+Technical Lead / Architect,automation testing,25,2827,0.88
+QA / Test Engineer,automation testing,610,2035,29.98
+QA / Test Engineer,software testing,536,2035,26.34
+QA / Test Engineer,Python (computer programming),282,2035,13.86
+QA / Test Engineer,Java (computer programming),269,2035,13.22
+QA / Test Engineer,ci/cd,209,2035,10.27
+QA / Test Engineer,JavaScript,126,2035,6.19
+QA / Test Engineer,SQL,116,2035,5.7
+QA / Test Engineer,ICT project management methodologies,112,2035,5.5
+QA / Test Engineer,restful api,80,2035,3.93
+QA / Test Engineer,C#,74,2035,3.64
+QA / Test Engineer,tools for software configuration management,59,2035,2.9
+QA / Test Engineer,project management,44,2035,2.16
+QA / Test Engineer,C++,32,2035,1.57
+QA / Test Engineer,oracle,26,2035,1.28
+QA / Test Engineer,sap,26,2035,1.28
+QA / Test Engineer,aws,25,2035,1.23
+QA / Test Engineer,kubernetes,24,2035,1.18
+QA / Test Engineer,networking,24,2035,1.18
+QA / Test Engineer,statistics,23,2035,1.13
+QA / Test Engineer,web services,22,2035,1.08
+QA / Test Engineer,CSS,21,2035,1.03
+QA / Test Engineer,DevOps,19,2035,0.93
+QA / Test Engineer,html,19,2035,0.93
+QA / Test Engineer,machine learning,17,2035,0.84
+QA / Test Engineer,microsoft azure,16,2035,0.79
+QA / Test Engineer,microservices,12,2035,0.59
+QA / Test Engineer,Angular,6,2035,0.29
+QA / Test Engineer,spring boot,6,2035,0.29
+QA / Test Engineer,react,4,2035,0.2
+QA / Test Engineer,hibernate,3,2035,0.15
+Other Tech,Python (computer programming),251,1711,14.67
+Other Tech,SQL,167,1711,9.76
+Other Tech,project management,163,1711,9.53
+Other Tech,oracle,124,1711,7.25
+Other Tech,statistics,114,1711,6.66
+Other Tech,aws,99,1711,5.79
+Other Tech,ICT project management methodologies,98,1711,5.73
+Other Tech,sap,84,1711,4.91
+Other Tech,machine learning,81,1711,4.73
+Other Tech,microsoft azure,78,1711,4.56
+Other Tech,networking,72,1711,4.21
+Other Tech,JavaScript,59,1711,3.45
+Other Tech,ci/cd,58,1711,3.39
+Other Tech,Java (computer programming),51,1711,2.98
+Other Tech,kubernetes,51,1711,2.98
+Other Tech,C#,45,1711,2.63
+Other Tech,C++,45,1711,2.63
+Other Tech,DevOps,44,1711,2.57
+Other Tech,CSS,39,1711,2.28
+Other Tech,software testing,39,1711,2.28
+Other Tech,automation testing,38,1711,2.22
+Other Tech,restful api,35,1711,2.05
+Other Tech,hibernate,27,1711,1.58
+Other Tech,html,27,1711,1.58
+Other Tech,web services,19,1711,1.11
+Other Tech,tools for software configuration management,16,1711,0.94
+Other Tech,microservices,11,1711,0.64
+Other Tech,spring boot,9,1711,0.53
+Other Tech,react,7,1711,0.41
+Other Tech,Angular,4,1711,0.23
+Full Stack Developer,Java (computer programming),700,1700,41.18
+Full Stack Developer,react,612,1700,36.0
+Full Stack Developer,CSS,459,1700,27.0
+Full Stack Developer,JavaScript,445,1700,26.18
+Full Stack Developer,Angular,441,1700,25.94
+Full Stack Developer,spring boot,370,1700,21.76
+Full Stack Developer,microservices,314,1700,18.47
+Full Stack Developer,html,274,1700,16.12
+Full Stack Developer,SQL,196,1700,11.53
+Full Stack Developer,C#,195,1700,11.47
+Full Stack Developer,Python (computer programming),195,1700,11.47
+Full Stack Developer,restful api,193,1700,11.35
+Full Stack Developer,ci/cd,187,1700,11.0
+Full Stack Developer,aws,181,1700,10.65
+Full Stack Developer,hibernate,136,1700,8.0
+Full Stack Developer,microsoft azure,118,1700,6.94
+Full Stack Developer,kubernetes,94,1700,5.53
+Full Stack Developer,ICT project management methodologies,91,1700,5.35
+Full Stack Developer,tools for software configuration management,84,1700,4.94
+Full Stack Developer,C++,80,1700,4.71
+Full Stack Developer,web services,60,1700,3.53
+Full Stack Developer,oracle,39,1700,2.29
+Full Stack Developer,DevOps,33,1700,1.94
+Full Stack Developer,automation testing,17,1700,1.0
+Full Stack Developer,software testing,17,1700,1.0
+Full Stack Developer,networking,13,1700,0.76
+Full Stack Developer,machine learning,11,1700,0.65
+Full Stack Developer,project management,9,1700,0.53
+Full Stack Developer,statistics,8,1700,0.47
+Full Stack Developer,sap,6,1700,0.35
+Data Engineer,Python (computer programming),656,1300,50.46
+Data Engineer,SQL,436,1300,33.54
+Data Engineer,statistics,317,1300,24.38
+Data Engineer,aws,212,1300,16.31
+Data Engineer,microsoft azure,149,1300,11.46
+Data Engineer,ci/cd,101,1300,7.77
+Data Engineer,Java (computer programming),74,1300,5.69
+Data Engineer,ICT project management methodologies,48,1300,3.69
+Data Engineer,tools for software configuration management,42,1300,3.23
+Data Engineer,oracle,35,1300,2.69
+Data Engineer,machine learning,29,1300,2.23
+Data Engineer,DevOps,26,1300,2.0
+Data Engineer,project management,24,1300,1.85
+Data Engineer,software testing,21,1300,1.62
+Data Engineer,networking,14,1300,1.08
+Data Engineer,kubernetes,13,1300,1.0
+Data Engineer,sap,12,1300,0.92
+Data Engineer,C#,10,1300,0.77
+Data Engineer,restful api,10,1300,0.77
+Data Engineer,automation testing,9,1300,0.69
+Data Engineer,JavaScript,7,1300,0.54
+Data Engineer,C++,6,1300,0.46
+Data Engineer,web services,6,1300,0.46
+Data Engineer,Angular,4,1300,0.31
+Data Engineer,CSS,4,1300,0.31
+Data Engineer,react,4,1300,0.31
+Data Engineer,microservices,3,1300,0.23
+Data Engineer,spring boot,3,1300,0.23
+Data Engineer,html,2,1300,0.15
+Data Engineer,hibernate,1,1300,0.08
+DevOps / Cloud Engineer,DevOps,389,1083,35.92
+DevOps / Cloud Engineer,kubernetes,367,1083,33.89
+DevOps / Cloud Engineer,ci/cd,351,1083,32.41
+DevOps / Cloud Engineer,Python (computer programming),275,1083,25.39
+DevOps / Cloud Engineer,aws,233,1083,21.51
+DevOps / Cloud Engineer,microsoft azure,180,1083,16.62
+DevOps / Cloud Engineer,networking,93,1083,8.59
+DevOps / Cloud Engineer,SQL,79,1083,7.29
+DevOps / Cloud Engineer,Java (computer programming),60,1083,5.54
+DevOps / Cloud Engineer,tools for software configuration management,60,1083,5.54
+DevOps / Cloud Engineer,ICT project management methodologies,45,1083,4.16
+DevOps / Cloud Engineer,JavaScript,30,1083,2.77
+DevOps / Cloud Engineer,C++,26,1083,2.4
+DevOps / Cloud Engineer,oracle,21,1083,1.94
+DevOps / Cloud Engineer,statistics,18,1083,1.66
+DevOps / Cloud Engineer,project management,16,1083,1.48
+DevOps / Cloud Engineer,C#,15,1083,1.39
+DevOps / Cloud Engineer,machine learning,14,1083,1.29
+DevOps / Cloud Engineer,microservices,13,1083,1.2
+DevOps / Cloud Engineer,CSS,12,1083,1.11
+DevOps / Cloud Engineer,restful api,12,1083,1.11
+DevOps / Cloud Engineer,spring boot,9,1083,0.83
+DevOps / Cloud Engineer,html,8,1083,0.74
+DevOps / Cloud Engineer,software testing,8,1083,0.74
+DevOps / Cloud Engineer,web services,8,1083,0.74
+DevOps / Cloud Engineer,hibernate,7,1083,0.65
+DevOps / Cloud Engineer,sap,6,1083,0.55
+DevOps / Cloud Engineer,react,5,1083,0.46
+DevOps / Cloud Engineer,automation testing,4,1083,0.37
+DevOps / Cloud Engineer,Angular,3,1083,0.28
+IT Support / Sysadmin,networking,162,839,19.31
+IT Support / Sysadmin,Python (computer programming),75,839,8.94
+IT Support / Sysadmin,SQL,73,839,8.7
+IT Support / Sysadmin,project management,64,839,7.63
+IT Support / Sysadmin,oracle,55,839,6.56
+IT Support / Sysadmin,microsoft azure,37,839,4.41
+IT Support / Sysadmin,aws,30,839,3.58
+IT Support / Sysadmin,kubernetes,23,839,2.74
+IT Support / Sysadmin,sap,23,839,2.74
+IT Support / Sysadmin,Java (computer programming),20,839,2.38
+IT Support / Sysadmin,C++,15,839,1.79
+IT Support / Sysadmin,restful api,13,839,1.55
+IT Support / Sysadmin,C#,10,839,1.19
+IT Support / Sysadmin,CSS,9,839,1.07
+IT Support / Sysadmin,JavaScript,9,839,1.07
+IT Support / Sysadmin,ci/cd,9,839,1.07
+IT Support / Sysadmin,web services,8,839,0.95
+IT Support / Sysadmin,ICT project management methodologies,6,839,0.72
+IT Support / Sysadmin,DevOps,5,839,0.6
+IT Support / Sysadmin,statistics,5,839,0.6
+IT Support / Sysadmin,html,3,839,0.36
+IT Support / Sysadmin,machine learning,2,839,0.24
+IT Support / Sysadmin,microservices,2,839,0.24
+IT Support / Sysadmin,software testing,2,839,0.24
+IT Support / Sysadmin,tools for software configuration management,2,839,0.24
+IT Support / Sysadmin,Angular,1,839,0.12
+IT Support / Sysadmin,react,1,839,0.12
+ML / AI Engineer,machine learning,371,702,52.85
+ML / AI Engineer,Python (computer programming),360,702,51.28
+ML / AI Engineer,statistics,71,702,10.11
+ML / AI Engineer,kubernetes,68,702,9.69
+ML / AI Engineer,aws,54,702,7.69
+ML / AI Engineer,SQL,48,702,6.84
+ML / AI Engineer,C++,37,702,5.27
+ML / AI Engineer,microsoft azure,35,702,4.99
+ML / AI Engineer,ci/cd,33,702,4.7
+ML / AI Engineer,project management,25,702,3.56
+ML / AI Engineer,C#,24,702,3.42
+ML / AI Engineer,Java (computer programming),23,702,3.28
+ML / AI Engineer,DevOps,19,702,2.71
+ML / AI Engineer,ICT project management methodologies,16,702,2.28
+ML / AI Engineer,JavaScript,15,702,2.14
+ML / AI Engineer,tools for software configuration management,13,702,1.85
+ML / AI Engineer,restful api,12,702,1.71
+ML / AI Engineer,software testing,12,702,1.71
+ML / AI Engineer,CSS,9,702,1.28
+ML / AI Engineer,html,6,702,0.85
+ML / AI Engineer,microservices,6,702,0.85
+ML / AI Engineer,networking,5,702,0.71
+ML / AI Engineer,sap,4,702,0.57
+ML / AI Engineer,automation testing,3,702,0.43
+ML / AI Engineer,oracle,3,702,0.43
+ML / AI Engineer,Angular,2,702,0.28
+ML / AI Engineer,spring boot,2,702,0.28
+ML / AI Engineer,react,1,702,0.14
+Security Engineer,Python (computer programming),52,623,8.35
+Security Engineer,networking,37,623,5.94
+Security Engineer,microsoft azure,30,623,4.82
+Security Engineer,project management,23,623,3.69
+Security Engineer,restful api,22,623,3.53
+Security Engineer,Java (computer programming),21,623,3.37
+Security Engineer,JavaScript,20,623,3.21
+Security Engineer,aws,19,623,3.05
+Security Engineer,C++,15,623,2.41
+Security Engineer,ICT project management methodologies,14,623,2.25
+Security Engineer,ci/cd,13,623,2.09
+Security Engineer,sap,12,623,1.93
+Security Engineer,software testing,12,623,1.93
+Security Engineer,C#,8,623,1.28
+Security Engineer,kubernetes,7,623,1.12
+Security Engineer,web services,7,623,1.12
+Security Engineer,html,6,623,0.96
+Security Engineer,CSS,5,623,0.8
+Security Engineer,DevOps,5,623,0.8
+Security Engineer,oracle,5,623,0.8
+Security Engineer,statistics,5,623,0.8
+Security Engineer,machine learning,4,623,0.64
+Security Engineer,SQL,3,623,0.48
+Security Engineer,tools for software configuration management,2,623,0.32
+Security Engineer,Angular,1,623,0.16
+Security Engineer,microservices,1,623,0.16
+Security Engineer,react,1,623,0.16
+Security Engineer,spring boot,1,623,0.16
+Backend Developer,Java (computer programming),222,559,39.71
+Backend Developer,spring boot,157,559,28.09
+Backend Developer,microservices,119,559,21.29
+Backend Developer,restful api,89,559,15.92
+Backend Developer,Python (computer programming),87,559,15.56
+Backend Developer,aws,74,559,13.24
+Backend Developer,CSS,58,559,10.38
+Backend Developer,SQL,54,559,9.66
+Backend Developer,JavaScript,47,559,8.41
+Backend Developer,ci/cd,45,559,8.05
+Backend Developer,kubernetes,39,559,6.98
+Backend Developer,ICT project management methodologies,37,559,6.62
+Backend Developer,tools for software configuration management,34,559,6.08
+Backend Developer,hibernate,32,559,5.72
+Backend Developer,web services,25,559,4.47
+Backend Developer,microsoft azure,23,559,4.11
+Backend Developer,C#,21,559,3.76
+Backend Developer,html,16,559,2.86
+Backend Developer,C++,14,559,2.5
+Backend Developer,DevOps,12,559,2.15
+Backend Developer,react,12,559,2.15
+Backend Developer,sap,12,559,2.15
+Backend Developer,oracle,11,559,1.97
+Backend Developer,Angular,9,559,1.61
+Backend Developer,networking,8,559,1.43
+Backend Developer,software testing,7,559,1.25
+Backend Developer,machine learning,5,559,0.89
+Backend Developer,statistics,4,559,0.72
+Backend Developer,automation testing,3,559,0.54
+Backend Developer,project management,2,559,0.36
+Frontend Developer,JavaScript,234,496,47.18
+Frontend Developer,CSS,198,496,39.92
+Frontend Developer,react,166,496,33.47
+Frontend Developer,html,151,496,30.44
+Frontend Developer,Angular,103,496,20.77
+Frontend Developer,tools for software configuration management,42,496,8.47
+Frontend Developer,Java (computer programming),39,496,7.86
+Frontend Developer,restful api,33,496,6.65
+Frontend Developer,ci/cd,28,496,5.65
+Frontend Developer,ICT project management methodologies,22,496,4.44
+Frontend Developer,Python (computer programming),17,496,3.43
+Frontend Developer,microservices,17,496,3.43
+Frontend Developer,C++,14,496,2.82
+Frontend Developer,SQL,14,496,2.82
+Frontend Developer,spring boot,14,496,2.82
+Frontend Developer,C#,11,496,2.22
+Frontend Developer,web services,10,496,2.02
+Frontend Developer,kubernetes,7,496,1.41
+Frontend Developer,microsoft azure,7,496,1.41
+Frontend Developer,DevOps,6,496,1.21
+Frontend Developer,aws,6,496,1.21
+Frontend Developer,networking,6,496,1.21
+Frontend Developer,software testing,6,496,1.21
+Frontend Developer,hibernate,5,496,1.01
+Frontend Developer,oracle,4,496,0.81
+Frontend Developer,project management,3,496,0.6
+Frontend Developer,sap,3,496,0.6
+Frontend Developer,automation testing,2,496,0.4
+Frontend Developer,machine learning,2,496,0.4
+Frontend Developer,statistics,2,496,0.4
+Business Analyst,project management,122,493,24.75
+Business Analyst,ICT project management methodologies,80,493,16.23
+Business Analyst,statistics,64,493,12.98
+Business Analyst,SQL,49,493,9.94
+Business Analyst,software testing,27,493,5.48
+Business Analyst,Python (computer programming),20,493,4.06
+Business Analyst,sap,16,493,3.25
+Business Analyst,oracle,11,493,2.23
+Business Analyst,Java (computer programming),6,493,1.22
+Business Analyst,JavaScript,4,493,0.81
+Business Analyst,microsoft azure,4,493,0.81
+Business Analyst,C#,3,493,0.61
+Business Analyst,C++,3,493,0.61
+Business Analyst,aws,3,493,0.61
+Business Analyst,machine learning,3,493,0.61
+Business Analyst,CSS,2,493,0.41
+Business Analyst,html,2,493,0.41
+Business Analyst,networking,2,493,0.41
+Business Analyst,restful api,2,493,0.41
+Business Analyst,Angular,1,493,0.2
+Business Analyst,DevOps,1,493,0.2
+Business Analyst,automation testing,1,493,0.2
+Business Analyst,ci/cd,1,493,0.2
+Business Analyst,kubernetes,1,493,0.2
+Business Analyst,tools for software configuration management,1,493,0.2
+Business Analyst,web services,1,493,0.2
+Data Analyst,statistics,174,380,45.79
+Data Analyst,SQL,148,380,38.95
+Data Analyst,Python (computer programming),95,380,25.0
+Data Analyst,microsoft azure,17,380,4.47
+Data Analyst,project management,14,380,3.68
+Data Analyst,JavaScript,13,380,3.42
+Data Analyst,aws,13,380,3.42
+Data Analyst,machine learning,13,380,3.42
+Data Analyst,oracle,12,380,3.16
+Data Analyst,html,11,380,2.89
+Data Analyst,sap,10,380,2.63
+Data Analyst,ICT project management methodologies,7,380,1.84
+Data Analyst,CSS,6,380,1.58
+Data Analyst,C#,2,380,0.53
+Data Analyst,networking,2,380,0.53
+Data Analyst,web services,2,380,0.53
+Data Analyst,DevOps,1,380,0.26
+Data Analyst,automation testing,1,380,0.26
+Data Analyst,software testing,1,380,0.26
+Data Analyst,tools for software configuration management,1,380,0.26
+Mobile Developer,Java (computer programming),54,351,15.38
+Mobile Developer,tools for software configuration management,54,351,15.38
+Mobile Developer,JavaScript,39,351,11.11
+Mobile Developer,restful api,36,351,10.26
+Mobile Developer,C++,33,351,9.4
+Mobile Developer,ci/cd,25,351,7.12
+Mobile Developer,react,25,351,7.12
+Mobile Developer,ICT project management methodologies,15,351,4.27
+Mobile Developer,CSS,12,351,3.42
+Mobile Developer,aws,7,351,1.99
+Mobile Developer,html,6,351,1.71
+Mobile Developer,Python (computer programming),5,351,1.42
+Mobile Developer,networking,5,351,1.42
+Mobile Developer,software testing,4,351,1.14
+Mobile Developer,web services,4,351,1.14
+Mobile Developer,DevOps,3,351,0.85
+Mobile Developer,automation testing,3,351,0.85
+Mobile Developer,Angular,2,351,0.57
+Mobile Developer,machine learning,2,351,0.57
+Mobile Developer,project management,2,351,0.57
+Mobile Developer,C#,1,351,0.28
+Data Scientist,Python (computer programming),209,332,62.95
+Data Scientist,machine learning,201,332,60.54
+Data Scientist,statistics,130,332,39.16
+Data Scientist,SQL,72,332,21.69
+Data Scientist,microsoft azure,28,332,8.43
+Data Scientist,aws,23,332,6.93
+Data Scientist,kubernetes,18,332,5.42
+Data Scientist,tools for software configuration management,13,332,3.92
+Data Scientist,ci/cd,11,332,3.31
+Data Scientist,C++,9,332,2.71
+Data Scientist,ICT project management methodologies,8,332,2.41
+Data Scientist,Java (computer programming),8,332,2.41
+Data Scientist,JavaScript,5,332,1.51
+Data Scientist,project management,5,332,1.51
+Data Scientist,oracle,4,332,1.2
+Data Scientist,restful api,4,332,1.2
+Data Scientist,sap,4,332,1.2
+Data Scientist,C#,3,332,0.9
+Data Scientist,software testing,3,332,0.9
+Data Scientist,html,2,332,0.6
+Data Scientist,CSS,1,332,0.3
+Data Scientist,microservices,1,332,0.3
+Data Scientist,networking,1,332,0.3
+Data Scientist,react,1,332,0.3
+Database Administrator,oracle,49,197,24.87
+Database Administrator,SQL,39,197,19.8
+Database Administrator,Python (computer programming),22,197,11.17
+Database Administrator,aws,20,197,10.15
+Database Administrator,microsoft azure,15,197,7.61
+Database Administrator,C++,6,197,3.05
+Database Administrator,kubernetes,5,197,2.54
+Database Administrator,networking,4,197,2.03
+Database Administrator,software testing,3,197,1.52
+Database Administrator,C#,2,197,1.02
+Database Administrator,CSS,2,197,1.02
+Database Administrator,automation testing,2,197,1.02
+Database Administrator,ci/cd,2,197,1.02
+Database Administrator,restful api,2,197,1.02
+Database Administrator,DevOps,1,197,0.51
+Database Administrator,ICT project management methodologies,1,197,0.51
+Database Administrator,project management,1,197,0.51
+Database Administrator,statistics,1,197,0.51
+AI Trainer / Data Labeler,statistics,4,89,4.49
+AI Trainer / Data Labeler,tools for software configuration management,2,89,2.25
+AI Trainer / Data Labeler,Python (computer programming),1,89,1.12
+AI Trainer / Data Labeler,SQL,1,89,1.12
+AI Trainer / Data Labeler,aws,1,89,1.12
+AI Trainer / Data Labeler,hibernate,1,89,1.12
+AI Trainer / Data Labeler,machine learning,1,89,1.12
+Product Manager,project management,9,45,20.0
+Product Manager,ICT project management methodologies,8,45,17.78
+Product Manager,Python (computer programming),5,45,11.11
+Product Manager,machine learning,3,45,6.67
+Product Manager,CSS,2,45,4.44
+Product Manager,DevOps,1,45,2.22
+Product Manager,Java (computer programming),1,45,2.22
+Product Manager,JavaScript,1,45,2.22
+Product Manager,SQL,1,45,2.22
+Product Manager,ci/cd,1,45,2.22
+Product Manager,kubernetes,1,45,2.22
+Product Manager,microservices,1,45,2.22
+Product Manager,microsoft azure,1,45,2.22
+Product Manager,networking,1,45,2.22
+Product Manager,oracle,1,45,2.22
+Product Manager,spring boot,1,45,2.22
+Product Manager,statistics,1,45,2.22
+Product Manager,web services,1,45,2.22

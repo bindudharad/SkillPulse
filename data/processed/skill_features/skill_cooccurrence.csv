@@ -1,0 +1,501 @@
+skill_a,skill_b,cooccurrence_jobs,jaccard_similarity
+Java (computer programming),spring boot,1254,0.3163
+CSS,JavaScript,1047,0.2017
+Java (computer programming),microservices,1021,0.2433
+C#,CSS,973,0.1808
+Python (computer programming),SQL,964,0.1359
+JavaScript,html,920,0.3135
+CSS,html,864,0.2122
+microservices,spring boot,861,0.4086
+CSS,restful api,805,0.1651
+Java (computer programming),spring,769,0.2013
+CSS,Java (computer programming),743,0.1117
+CSS,web services,706,0.1671
+CSS,Python (computer programming),625,0.0782
+C#,Python (computer programming),613,0.087
+Python (computer programming),ci/cd,611,0.0969
+ci/cd,kubernetes,592,0.219
+Java (computer programming),restful api,578,0.1116
+Python (computer programming),aws,573,0.0927
+Python (computer programming),machine learning,565,0.1033
+Java (computer programming),Python (computer programming),560,0.0689
+CSS,development methodologies,553,0.1426
+C#,development methodologies,539,0.184
+C#,sap,534,0.128
+Java (computer programming),hibernate,526,0.1265
+Python (computer programming),statistics,496,0.0852
+Python (computer programming),kubernetes,493,0.085
+spring,spring boot,488,0.2636
+JavaScript,react,475,0.1362
+CSS,sap,471,0.0906
+Java (computer programming),SQL,463,0.0727
+C#,restful api,452,0.106
+automation testing,software testing,446,0.2571
+Java (computer programming),react,434,0.0927
+C++,Python (computer programming),434,0.0714
+Python (computer programming),hive,424,0.083
+Java (computer programming),full stack,417,0.1046
+Java (computer programming),ci/cd,414,0.0784
+microservices,spring,410,0.2125
+Python (computer programming),pyspark,409,0.0798
+CSS,react,405,0.0873
+C#,Visual Studio .NET,401,0.1315
+Java (computer programming),JavaScript,400,0.0676
+C++,CSS,400,0.0831
+C#,application design,392,0.1259
+Java (computer programming),aws,391,0.0761
+application design,design principles,383,0.3718
+development methodologies,sap,371,0.154
+Angular,Java (computer programming),368,0.0861
+Python (computer programming),microsoft azure,366,0.0609
+docker,kubernetes,364,0.2224
+application design,sap,355,0.1442
+hibernate,spring boot,353,0.1695
+CSS,jsp,353,0.0918
+CSS,hibernate,351,0.0824
+JavaScript,restful api,349,0.0821
+boot,spring boot,348,0.234
+artificial intelligence,machine learning,345,0.2239
+Java (computer programming),boot,343,0.0917
+C++,Java (computer programming),334,0.0674
+Python (computer programming),artificial intelligence,334,0.0614
+hibernate,microservices,333,0.1584
+hr generalist activities,screening,332,0.8117
+SQL,statistics,330,0.0799
+CSS,SQL,326,0.0507
+C#,project management,326,0.0776
+DevOps,ci/cd,323,0.1267
+Python (computer programming),Scala,320,0.0617
+CSS,bootstrap,320,0.0849
+Python (computer programming),"data extraction, transformation and loading tools",320,0.0602
+SQL,"data extraction, transformation and loading tools",319,0.0922
+restful api,web services,311,0.1043
+sap,sap hana,305,0.1405
+hibernate,spring,299,0.1984
+automation testing,tools for ICT test automation,298,0.2453
+aws,microsoft azure,298,0.1021
+aws,kubernetes,295,0.104
+Python (computer programming),natural language processing,285,0.0558
+Java (computer programming),web services,283,0.0599
+Python (computer programming),restful api,282,0.0421
+Java (computer programming),kubernetes,279,0.0582
+aws,ci/cd,277,0.0796
+Python (computer programming),oracle,274,0.0453
+SQL,oracle,273,0.0652
+sap abap,sap hana,273,0.4596
+CSS,ci/cd,272,0.0509
+Angular,react,271,0.1343
+C#,JavaScript,268,0.0535
+C#,Java (computer programming),267,0.0433
+CSS,jquery,266,0.0685
+.net core,C#,265,0.0916
+C#,design principles,265,0.0873
+restful api,spring boot,264,0.0815
+Python (computer programming),software testing,264,0.0439
+Python (computer programming),data engineering,263,0.051
+boot,microservices,261,0.1658
+project management,sap,261,0.0729
+C#,oracle,261,0.0687
+SQL,aws,260,0.0561
+Python (computer programming),data modeling,260,0.0478
+machine learning,natural language processing,258,0.2071
+Python (computer programming),sap,258,0.0385
+C#,SQL,255,0.046
+ci/cd,restful api,253,0.0679
+Python (computer programming),development methodologies,253,0.0462
+jsp,web services,249,0.1595
+node.js,react,247,0.1484
+aws,spring boot,247,0.0814
+JavaScript,Python (computer programming),243,0.0333
+DevOps,kubernetes,242,0.1207
+C#,ICT project management methodologies,242,0.0578
+boot,spring,241,0.2497
+JavaScript,TypeScript,240,0.0865
+react,spring boot,240,0.0914
+design principles,restful api,239,0.1001
+CSS,ICT project management methodologies,236,0.0458
+CSS,full stack,236,0.0577
+business analysis,project management,236,0.1125
+sap,sap abap,233,0.1071
+Angular,spring boot,231,0.107
+Python (computer programming),project management,231,0.0352
+JavaScript,jquery,230,0.081
+Java (computer programming),kafka,230,0.0593
+aws,gcp,230,0.0982
+SQL,microservices,229,0.0526
+Java (computer programming),tools for ICT test automation,228,0.0548
+full stack,react,228,0.125
+microservices,restful api,224,0.0683
+tools for software configuration management,version control,223,0.1785
+C#,C++,222,0.0551
+html,react,221,0.0906
+ci/cd,docker,220,0.0914
+SPARK,Scala,219,0.3076
+software testing,tools for ICT test automation,218,0.1244
+.net core,Visual Studio .NET,217,0.2177
+CSS,spring boot,216,0.0438
+Angular,CSS,215,0.0494
+SQL,data modeling,214,0.0589
+Python (computer programming),algorithms,213,0.0403
+Angular,microservices,213,0.0978
+Python (computer programming),data warehousing,213,0.0406
+C#,technical leadership,213,0.0717
+hibernate,web services,213,0.106
+DevOps,aws,212,0.0849
+aws,microservices,211,0.0687
+microservices,react,211,0.0794
+Scala,hive,211,0.2324
+SQL,pyspark,210,0.0606
+ICT project management methodologies,JavaScript,208,0.0507
+DevOps,Python (computer programming),204,0.036
+C#,microsoft azure,203,0.0519
+Python (computer programming),snowflake,203,0.0394
+ICT project management methodologies,project management,203,0.0604
+Python (computer programming),computer vision,202,0.0397
+JavaScript,web services,202,0.0554
+CSS,design principles,200,0.0492
+CSS,microservices,199,0.0403
+SQL,microsoft azure,197,0.0456
+Python (computer programming),gcp,197,0.0356
+Python (computer programming),automation testing,196,0.0348
+Java (computer programming),jsp,196,0.0481
+automation testing,manual testing,195,0.1873
+computer vision,machine learning,194,0.1594
+application design,restful api,194,0.0736
+SQL,ci/cd,193,0.0397
+CSS,spring,192,0.0444
+design principles,sap,192,0.0793
+CSS,tools for software configuration management,191,0.0429
+"data extraction, transformation and loading tools",data warehousing,190,0.1921
+Python (computer programming),SPARK,190,0.0369
+Java (computer programming),html,190,0.0394
+Java (computer programming),software testing,189,0.0389
+manual testing,software testing,188,0.1249
+machine learning,statistics,188,0.0836
+ci/cd,software testing,187,0.0605
+kubernetes,microsoft azure,186,0.0724
+CSS,application design,186,0.0434
+SQL,snowflake,184,0.0556
+SQL,spring boot,182,0.0414
+SQL,data engineering,181,0.0536
+ICT project management methodologies,coding,181,0.0787
+ci/cd,microsoft azure,180,0.0563
+JavaScript,front end,180,0.0637
+SQL,data warehousing,179,0.0523
+ICT project management methodologies,Python (computer programming),179,0.0275
+SQL,web services,179,0.0427
+JavaScript,node.js,178,0.0608
+JavaScript,tools for software configuration management,177,0.0523
+MySQL,PostgreSQL,176,0.175
+Java (computer programming),automation testing,175,0.0396
+Scala,pyspark,174,0.1839
+restful api,sap,174,0.0451
+JavaScript,bootstrap,173,0.061
+Angular,full stack,171,0.1218
+Angular,JavaScript,170,0.0513
+ci/cd,microservices,167,0.051
+Python (computer programming),linux,167,0.0297
+project management,technical leadership,167,0.0776
+react,restful api,166,0.0513
+JavaScript,ci/cd,166,0.038
+Java (computer programming),api,165,0.0392
+TypeScript,react,164,0.0991
+Python (computer programming),github,163,0.0308
+C#,html,162,0.0425
+hibernate,restful api,162,0.0577
+Angular,SQL,161,0.0419
+Angular,C#,160,0.0465
+aws,docker,158,0.0685
+automation testing,ci/cd,158,0.0593
+sap,web services,158,0.0506
+kafka,spring boot,157,0.0924
+artificial intelligence,natural language processing,156,0.1436
+C#,SQL Server,155,0.0516
+SQL,restful api,155,0.0312
+technical leadership,technical support,155,0.2083
+Java (computer programming),bootstrap,154,0.0384
+kubernetes,restful api,154,0.0481
+SQL,power bi,152,0.045
+C++,linux,151,0.0675
+JavaScript,MySQL,151,0.0501
+C++,JavaScript,151,0.0379
+oracle,sap,151,0.0469
+software testing,test cases,150,0.0924
+SQL,Visual Studio .NET,149,0.0402
+SQL,hive,149,0.0423
+JavaScript,hibernate,148,0.0438
+html,jquery,148,0.0914
+DevOps,microsoft azure,148,0.0678
+aws,react,148,0.0488
+SQL,react,147,0.0339
+kubernetes,terraform,147,0.0964
+ICT project management methodologies,tools for software configuration management,147,0.0573
+JavaScript,full stack,146,0.0471
+C++,ICT project management methodologies,145,0.0461
+application design,project management,145,0.0581
+html,restful api,144,0.0457
+JavaScript,coding,144,0.0452
+hive,pyspark,144,0.1436
+kubernetes,microservices,143,0.0534
+performance tuning,sap,143,0.0552
+development methodologies,jsp,143,0.1226
+Python (computer programming),tools for software configuration management,142,0.0245
+gcp,microsoft azure,141,0.0687
+C#,web services,141,0.0368
+algorithms,machine learning,140,0.0952
+full stack,spring boot,140,0.0695
+Angular,Visual Studio .NET,140,0.0921
+Java (computer programming),docker,139,0.0326
+api,restful api,139,0.0552
+C#,software testing,139,0.0359
+application design,sap hana,139,0.1224
+Python (computer programming),api,138,0.0253
+Python (computer programming),docker,138,0.0252
+CSS,sap hana,138,0.0346
+Python (computer programming),react,137,0.0221
+"data extraction, transformation and loading tools",data modeling,137,0.1064
+JavaScript,SQL,137,0.0247
+SQL,gcp,136,0.0364
+aws,statistics,136,0.045
+Java (computer programming),oracle,136,0.0274
+data warehousing,hive,136,0.1451
+oracle,project management,134,0.0438
+CSS,kubernetes,134,0.0276
+C++,full stack,134,0.0641
+Jenkins (tools for software configuration management),Python (computer programming),132,0.0253
+design principles,sap hana,132,0.1404
+DevOps,terraform,131,0.1172
+microservices,web services,131,0.0499
+application design,sap abap,131,0.1216
+DevOps,docker,130,0.0898
+ci/cd,react,130,0.0405
+SQL,hibernate,130,0.0332
+ci/cd,github,130,0.0561
+ICT project management methodologies,sap,130,0.036
+artificial intelligence,computer vision,129,0.1265
+CSS,Visual Studio .NET,129,0.0301
+SQL,kubernetes,129,0.03
+application design,development methodologies,129,0.089
+JavaScript,backend,128,0.0419
+design principles,sap abap,128,0.146
+networking,root cause analysis,128,0.0968
+ci/cd,terraform,127,0.0585
+html,web services,127,0.0525
+Java (computer programming),microsoft azure,126,0.0251
+SQL,sap,126,0.0253
+data engineering,pyspark,125,0.1374
+CSS,TypeScript,125,0.0315
+restful api,spring,125,0.0454
+data engineering,statistics,124,0.073
+CSS,salesforce,124,0.0313
+Java (computer programming),project management,124,0.0228
+.net core,Angular,123,0.099
+Python (computer programming),tools for ICT test automation,123,0.0224
+spring boot,web services,123,0.0467
+backend,front end,123,0.1352
+C++,algorithms,123,0.0624
+ci/cd,spring boot,122,0.0367
+kafka,microservices,122,0.0703
+SPARK,hive,122,0.1459
+SQL,Scala,121,0.0343
+Python (computer programming),power bi,121,0.023
+C++,restful api,121,0.035
+Visual Studio .NET,microsoft azure,120,0.0585
+restful api,tools for software configuration management,120,0.0417
+Jenkins (tools for software configuration management),Scala,119,0.1448
+Angular,html,118,0.0572
+CSS,software testing,118,0.0243
+C#,ci/cd,118,0.026
+data modeling,data warehousing,117,0.1036
+aws,restful api,116,0.0313
+linux,networking,116,0.0663
+Java (computer programming),tools for software configuration management,115,0.025
+CSS,sap abap,115,0.0292
+computer vision,natural language processing,114,0.1746
+Python (computer programming),web services,114,0.0186
+full stack,spring,114,0.0809
+ICT project management methodologies,Java (computer programming),113,0.0211
+aws,terraform,113,0.0559
+C++,SQL,113,0.0249
+kubernetes,spring boot,113,0.0418
+ci/cd,tools for software configuration management,112,0.0396
+Jenkins (tools for software configuration management),ci/cd,111,0.0495
+oracle,performance tuning,111,0.0562
+"data extraction, transformation and loading tools",hive,111,0.0973
+CSS,version control,111,0.0275
+TypeScript,node.js,110,0.1288
+Java (computer programming),sap,110,0.0195
+aws,cloud,110,0.047
+CSS,aws,110,0.0206
+api,microservices,109,0.0542
+JavaScript,version control,109,0.0368
+react,spring,108,0.0507
+Python (computer programming),computer programming,108,0.0199
+sap,software testing,108,0.0335
+SQL,spring,107,0.0278
+ICT project management methodologies,restful api,107,0.0293
+backend,tools for software configuration management,107,0.0723
+"data extraction, transformation and loading tools",oracle,107,0.0553
+boot,hibernate,106,0.0886
+SQL,machine learning,106,0.0261
+CSS,operate relational database management system,106,0.0264
+ci/cd,html,106,0.0339
+bootstrap,html,105,0.0656
+full stack,microservices,105,0.0513
+SQL,operate relational database management system,105,0.0304
+Java (computer programming),algorithms,104,0.025
+Python (computer programming),node.js,104,0.0193
+Visual Studio .NET,react,103,0.0506
+ICT project management methodologies,jira,103,0.0523
+SQL,performance tuning,103,0.0277
+gcp,kubernetes,103,0.0513
+CSS,oracle,102,0.0207
+CSS,algorithms,102,0.0249
+power bi,statistics,101,0.0596
+data engineering,hive,101,0.1083
+C++,design principles,101,0.049
+github,kubernetes,100,0.058
+front end,html,100,0.0624
+C#,react,99,0.0249
+pyspark,statistics,99,0.0539
+Python (computer programming),terraform,99,0.019
+Java (computer programming),node.js,98,0.0235
+backend,coding,98,0.078
+restful api,salesforce,98,0.0418
+hr generalist activities,sap,98,0.0431
+Python (computer programming),software,97,0.0183
+JavaScript,aws,97,0.0227
+SQL,tools for software configuration management,97,0.0244
+ICT project management methodologies,SQL,97,0.0205
+ICT project management methodologies,MySQL,97,0.0437
+Python (computer programming),performance tuning,97,0.0174
+root cause analysis,software testing,97,0.0592
+.net core,microsoft azure,96,0.0538
+cloud,gcp,96,0.0721
+Scala,aws,96,0.0427
+ICT project management methodologies,web services,96,0.033
+project management,technical support,96,0.0447
+JavaScript,spring boot,95,0.0239
+docker,microservices,95,0.0462
+"data extraction, transformation and loading tools",statistics,95,0.0488
+ICT project management methodologies,analytical,95,0.0411
+ICT project management methodologies,oracle,95,0.0317
+spring,web services,95,0.0468
+Python (computer programming),microservices,94,0.0148
+ICT project management methodologies,front end,94,0.0455
+project management,software testing,94,0.0308
+algorithms,statistics,93,0.0515
+bootstrap,react,93,0.0541
+ci/cd,tools for ICT test automation,93,0.0369
+SQL,SQL Server,93,0.0268
+"data extraction, transformation and loading tools",snowflake,92,0.094
+ICT project management methodologies,backend,92,0.041
+Angular,node.js,92,0.0686
+JavaScript,Visual Studio .NET,92,0.0284
+Java (computer programming),application design,92,0.0207
+development methodologies,technical leadership,92,0.0788
+.net core,SQL,91,0.0262
+docker,microsoft azure,91,0.0456
+algorithms,data structures,91,0.1143
+SPARK,pyspark,91,0.1048
+Java (computer programming),gcp,91,0.0206
+data engineering,"data extraction, transformation and loading tools",91,0.0867
+hibernate,jsp,91,0.0651
+C++,sap,91,0.0262
+microsoft azure,react,90,0.0332
+bootstrap,spring boot,90,0.0494
+Python (computer programming),full stack,90,0.0163
+SPARK,statistics,90,0.0543
+SQL,software testing,90,0.0208
+C++,hibernate,90,0.0372
+full stack,restful api,90,0.0346
+Jenkins (tools for software configuration management),SPARK,90,0.1304
+aws,pyspark,89,0.039
+oracle,restful api,89,0.027
+restful api,software testing,89,0.0274
+erp,sap,89,0.0393
+Scala,statistics,89,0.0489
+Angular,TypeScript,88,0.0702
+Angular,spring,88,0.0526
+SPARK,aws,88,0.042
+DevOps,ICT project management methodologies,88,0.0344
+data modeling,hive,88,0.0715
+data modeling,statistics,87,0.043
+coding,front end,87,0.0799
+Python (computer programming),data management,87,0.0166
+C#,data modeling,87,0.0259
+C#,technical support,87,0.0288
+ci/cd,spring,86,0.0315
+SQL,docker,86,0.0234
+aws,node.js,86,0.0384
+CSS,node.js,86,0.021
+C++,networking,86,0.0344
+C#,sap hana,86,0.0279
+design principles,web services,86,0.048
+automation testing,test cases,85,0.069
+JavaScript,microservices,85,0.0214
+Java (computer programming),operate relational database management system,85,0.0207
+Java (computer programming),computer programming,85,0.0202
+Java (computer programming),architecture,85,0.0197
+Python (computer programming),networking,85,0.0144
+application design,technical leadership,85,0.0702
+jsp,restful api,85,0.0344
+performance tuning,sap hana,85,0.0769
+TypeScript,html,84,0.0516
+Python (computer programming),html,84,0.0137
+Java (computer programming),github,84,0.0203
+JavaScript,oracle,84,0.0218
+tools for software configuration management,web services,84,0.0387
+jsp,sap,84,0.0341
+Jenkins (tools for software configuration management),github,83,0.1036
+DevOps,Java (computer programming),83,0.0182
+ICT project management methodologies,version control,83,0.0388
+oracle,web services,83,0.0325
+DevOps,SQL,82,0.0209
+SQL,project management,82,0.0169
+Angular,restful api,82,0.0288
+microsoft azure,pyspark,82,0.0429
+data modeling,oracle,82,0.0404
+C++,web services,82,0.0299
+bootstrap,web services,82,0.0506
+full stack,hibernate,82,0.0533
+application design,oracle,82,0.0392
+CSS,data modeling,82,0.019
+.net core,react,81,0.046
+cloud,microsoft azure,81,0.0407
+Angular,aws,81,0.0309
+SQL,api,81,0.0222
+JavaScript,project management,81,0.0187
+CSS,microsoft azure,81,0.0162
+JavaScript,spring,81,0.0242
+bootstrap,spring,80,0.0664
+Angular,microsoft azure,80,0.0356
+quality assurance,software testing,80,0.0495
+PostgreSQL,microservices,80,0.04
+JavaScript,PostgreSQL,80,0.0258
+DevOps,gcp,80,0.0498
+JavaScript,jsp,80,0.0263
+C#,sap abap,80,0.0265
+Python (computer programming),application design,80,0.0141
+Java (computer programming),development methodologies,80,0.0181
+microsoft azure,terraform,79,0.0471
+aws,full stack,79,0.0331
+PostgreSQL,Python (computer programming),79,0.0144
+backend,version control,79,0.0775
+C++,html,79,0.0287
+C++,application design,79,0.0346
+DevOps,Jenkins (tools for software configuration management),78,0.0635
+Jenkins (tools for software configuration management),docker,78,0.0793
+SQL,jquery,78,0.0222
+PostgreSQL,aws,78,0.0337
+jquery,web services,78,0.0463
+Scala,data engineering,78,0.084
+ICT project management methodologies,application design,78,0.0317
+microsoft azure,statistics,77,0.0285
+ICT project management methodologies,html,77,0.0263
+Python (computer programming),spring boot,77,0.0121
+ICT project management methodologies,machine learning,77,0.0282
+data warehousing,oracle,77,0.0431
+autocad,think creatively,76,0.0758
+manual testing,tools for ICT test automation,76,0.0801
+analytical,statistics,76,0.0387

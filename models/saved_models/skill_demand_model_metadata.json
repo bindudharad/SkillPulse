@@ -1,0 +1,39 @@
+{
+  "model_name": "skill_demand_kmeans",
+  "model_type": "sklearn.pipeline.Pipeline(SimpleImputer -> StandardScaler -> KMeans)",
+  "model_file": "models/saved_models/skill_demand_kmeans.joblib",
+  "training_timestamp_utc": "2026-11-30T14:35:34Z",
+  "random_state": 42,
+  "n_init": 20,
+  "selected_k": 5,
+  "feature_columns": [
+    "log_job_count",
+    "demand_pct",
+    "role_coverage_pct",
+    "city_coverage_pct",
+    "median_salary_lpa",
+    "mean_min_experience",
+    "fresher_share_pct",
+    "remote_hybrid_share_pct"
+  ],
+  "cluster_labels": {
+    "3": "Core Broad-Market Skills",
+    "1": "Cross-Role Generalist Skills",
+    "0": "Higher-Compensation Specialized Skills",
+    "4": "Entry-Level Accessible Skills",
+    "2": "Domain-Specific / Narrower-Scope Skills (Cluster 2)"
+  },
+  "data_fingerprint": {
+    "jobs_cleaned_sha256": "89f659438b6a9a9d044fcfbbd4251eeb4ceaaaafef9b58871e2e3bf205ae43c2",
+    "job_skill_relationships_sha256": "d2abe390b58285c895f88c517c2ae97025f44ddfb97aaad3802122a17522b534"
+  },
+  "data_summary": {
+    "total_jobs_universe": 32438,
+    "total_roles_universe": 19,
+    "total_matched_cities_universe": 304,
+    "total_canonical_skills_before_filter": 18468,
+    "eligible_skills_clustered": 1350,
+    "min_job_count_threshold": 25,
+    "min_salary_sample_threshold": 5
+  }
+}

@@ -1,0 +1,55 @@
+# Dependencies & virtual environments
+node_modules/
+frontend/node_modules/
+venv/
+.venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+coverage/
+
+# Frontend build outputs
+dist/
+frontend/dist/
+build/
+.next/
+
+# Environment variables & secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+!.env.example
+!frontend/.env.example
+
+# Backups, logs & OS artifacts
+backups/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Immutable raw third-party archives (contain unredacted recruiter PII & VERIFICATION_REQUIRED licences; preserved locally)
+sources/
+
+# Large intermediate & raw unredacted staging datasets (kept locally; keep blank NLP eval template)
+data/interim/*
+!data/interim/nlp_manual_eval_template_200.csv
+data/raw/job_postings/
+data/raw/skill_taxonomy/
+
+# Redundant >40MB staging duplicates superseded by canonical backend tables in data/processed/
+data/processed/cleaned_jobs/india_tech_talent_intelligence/
+data/processed/normalized_skills/india_tech_talent_intelligence/
+data/processed/normalized_skills/skill_job_relationships_deduplicated.csv

@@ -1,0 +1,21 @@
+original_city,normalized_city,job_count,candidate_states
+Aurangabad,aurangabad,73,Bihar; Maharashtra
+Udaipur,udaipur,28,Rajasthan; Tripura
+Raipur,raipur,17,Chhattisgarh; Rajasthan; Uttarakhand
+Jodhpur,jodhpur,11,Gujarat; Rajasthan
+Kota,kota,5,Chhattisgarh; Rajasthan; Uttar Pradesh
+Sirsa,sirsa,4,Haryana; Uttar Pradesh
+Bilaspur,bilaspur,4,Chhattisgarh; Haryana; Himachal Pradesh; Uttar Pradesh
+Durgapur,durgapur,3,Maharashtra; West Bengal
+Mandal,mandal,3,Gujarat; Rajasthan
+Nagar,nagar,2,Himachal Pradesh; Rajasthan
+Shahpura,shahpura,2,Madhya Pradesh; Rajasthan
+Hamirpur,hamirpur,1,Himachal Pradesh; Uttar Pradesh
+Khanapur,khanapur,1,Karnataka; Maharashtra
+Kharagpur,kharagpur,1,Bihar; West Bengal
+Banda,banda,1,Madhya Pradesh; Uttar Pradesh
+Raigarh,raigarh,1,Chhattisgarh; Maharashtra
+Gorakhpur,gorakhpur,1,Haryana; Uttar Pradesh
+Rampur,rampur,1,Himachal Pradesh; Uttar Pradesh
+Farrukhnagar,farrukhnagar,1,Haryana; Telangana
+Srinagar,srinagar,1,Jammu and Kashmir; Uttarakhand

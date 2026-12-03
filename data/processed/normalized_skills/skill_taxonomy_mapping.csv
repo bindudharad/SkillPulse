@@ -1,0 +1,88 @@
+canonical_skill_id,skill_name,esco_preferred_label,taxonomy_source,domain,aliases
+key_12387,Python,Python (computer programming),esco,Programming Languages,python; python3; python 3
+key_2630,Java,Java (computer programming),esco,Programming Languages,java; core java; java 8; java 11; java 17
+key_4598,JavaScript,JavaScript,esco,Programming Languages,javascript; java script; ecmascript
+key_8619,TypeScript,TypeScript,esco,Programming Languages,typescript; type script
+key_11154,C++,C++,esco,Programming Languages,c++; cpp
+key_5384,C#,C#,esco,Programming Languages,c#; c sharp; c-sharp
+CUSTOM:go,Go,,custom_tech_taxonomy,Programming Languages,golang; go lang
+CUSTOM:rust,Rust,,custom_tech_taxonomy,Programming Languages,rust lang; rust programming
+key_5722,R,R,esco,Programming Languages,r programming; r language
+key_15146,Scala,Scala,esco,Programming Languages,scala
+key_4939,PHP,PHP,esco,Programming Languages,php
+key_1940,Ruby,Ruby (computer programming),esco,Programming Languages,ruby; ruby on rails
+CUSTOM:kotlin,Kotlin,,custom_tech_taxonomy,Programming Languages,kotlin
+key_11570,Swift,Swift (computer programming),esco,Programming Languages,swift
+CUSTOM:shell_scripting,Shell Scripting,,custom_tech_taxonomy,Programming Languages,bash; shell scripting; shell script
+key_6161,SQL,SQL,esco,Database,sql; t-sql; pl/sql; plsql
+key_10460,PostgreSQL,PostgreSQL,esco,Database,postgresql; postgres; postgre sql
+key_5492,MySQL,MySQL,esco,Database,mysql; my sql
+CUSTOM:mongodb,MongoDB,,custom_tech_taxonomy,Database,mongodb; mongo db
+CUSTOM:oracle_database,Oracle Database,,custom_tech_taxonomy,Database,oracle db; oracle database; oracle sql
+key_11671,Microsoft SQL Server,SQL Server,esco,Database,sql server; ms sql; mssql; microsoft sql server
+CUSTOM:redis,Redis,,custom_tech_taxonomy,Database,redis
+CUSTOM:elasticsearch,Elasticsearch,,custom_tech_taxonomy,Database,elasticsearch; elastic search
+CUSTOM:snowflake,Snowflake,,custom_tech_taxonomy,Database,snowflake
+CUSTOM:cassandra,Cassandra,,custom_tech_taxonomy,Database,cassandra
+CUSTOM:dynamodb,DynamoDB,,custom_tech_taxonomy,Database,dynamodb; dynamo db
+key_8223,Data Analysis,statistics,esco,Data Science,data analysis; data analytics
+CUSTOM:data_science,Data Science,,custom_tech_taxonomy,Data Science,data science
+CUSTOM:pandas,Pandas,,custom_tech_taxonomy,Data Science,pandas
+CUSTOM:numpy,NumPy,,custom_tech_taxonomy,Data Science,numpy
+CUSTOM:apache_spark,Apache Spark,,custom_tech_taxonomy,Data Science,pyspark; apache spark; spark
+CUSTOM:apache_kafka,Apache Kafka,,custom_tech_taxonomy,Data Science,kafka; apache kafka
+CUSTOM:apache_airflow,Apache Airflow,,custom_tech_taxonomy,Data Science,airflow; apache airflow
+CUSTOM:databricks,Databricks,,custom_tech_taxonomy,Data Science,databricks
+key_9876,ETL,"data extraction, transformation and loading tools",esco,Data Science,etl; elt
+key_13603,Hadoop,Hadoop,esco,Data Science,hadoop; hive
+key_8223,Statistics,statistics,esco,Data Science,statistics; statistical analysis; statistical modeling
+key_4444,Machine Learning,machine learning,esco,Machine Learning,machine learning; scikit-learn; sklearn
+key_14055,Deep Learning,deep learning,esco,Deep Learning,deep learning; neural networks; cnn; rnn
+CUSTOM:pytorch,PyTorch,,custom_tech_taxonomy,Deep Learning,pytorch
+key_8012,TensorFlow,computer vision,esco,Deep Learning,tensorflow; keras
+key_15153,Natural Language Processing,natural language processing,esco,Artificial Intelligence,natural language processing; nlp
+key_8012,Computer Vision,computer vision,esco,Artificial Intelligence,computer vision; opencv
+CUSTOM:generative_ai,Generative AI,,custom_tech_taxonomy,Artificial Intelligence,generative ai; genai; gen ai; llm; llms; large language model
+CUSTOM:rag,RAG,,custom_tech_taxonomy,Artificial Intelligence,retrieval augmented generation; rag
+CUSTOM:langchain,LangChain,,custom_tech_taxonomy,Artificial Intelligence,langchain; langgraph
+CUSTOM:llmops,LLMOps,,custom_tech_taxonomy,Artificial Intelligence,llmops; mlops
+CUSTOM:artificial_intelligence,Artificial Intelligence,,custom_tech_taxonomy,Artificial Intelligence,artificial intelligence
+CUSTOM:power_bi,Power BI,,custom_tech_taxonomy,Business Intelligence,power bi; powerbi; power-bi
+CUSTOM:tableau,Tableau,,custom_tech_taxonomy,Business Intelligence,tableau
+CUSTOM:microsoft_excel,Microsoft Excel,,custom_tech_taxonomy,Business Intelligence,microsoft excel; ms excel; advanced excel; excel
+CUSTOM:looker,Looker,,custom_tech_taxonomy,Business Intelligence,looker
+CUSTOM:qlik,Qlik,,custom_tech_taxonomy,Business Intelligence,qlikview; qlik sense; qlik
+CUSTOM:aws,AWS,,custom_tech_taxonomy,Cloud Computing,aws; amazon web services; ec2; s3; aws lambda
+CUSTOM:microsoft_azure,Microsoft Azure,,custom_tech_taxonomy,Cloud Computing,azure; microsoft azure; ms azure
+CUSTOM:gcp,GCP,,custom_tech_taxonomy,Cloud Computing,gcp; google cloud; google cloud platform; bigquery
+CUSTOM:docker,Docker,,custom_tech_taxonomy,DevOps,docker
+CUSTOM:kubernetes,Kubernetes,,custom_tech_taxonomy,DevOps,kubernetes; k8s
+CUSTOM:ci_cd,CI/CD,,custom_tech_taxonomy,DevOps,ci/cd; ci cd; cicd
+key_14518,Jenkins,Jenkins (tools for software configuration management),esco,DevOps,jenkins
+CUSTOM:terraform,Terraform,,custom_tech_taxonomy,DevOps,terraform
+key_7392,Ansible,Ansible,esco,DevOps,ansible
+key_9878,Git,tools for software configuration management,esco,DevOps,git; github; gitlab; bitbucket
+CUSTOM:linux,Linux,,custom_tech_taxonomy,DevOps,linux; unix; ubuntu
+CUSTOM:prometheus,Prometheus,,custom_tech_taxonomy,DevOps,prometheus; grafana
+CUSTOM:react,React,,custom_tech_taxonomy,Web Development,react; reactjs; react.js
+key_2981,Angular,Angular,esco,Web Development,angular; angularjs
+CUSTOM:vue_js,Vue.js,,custom_tech_taxonomy,Web Development,vue; vuejs; vue.js
+CUSTOM:node_js,Node.js,,custom_tech_taxonomy,Web Development,node.js; nodejs; node js
+CUSTOM:next_js,Next.js,,custom_tech_taxonomy,Web Development,next.js; nextjs
+CUSTOM:spring_boot,Spring Boot,,custom_tech_taxonomy,Web Development,spring boot; springboot
+CUSTOM:django,Django,,custom_tech_taxonomy,Web Development,django
+CUSTOM:flask,Flask,,custom_tech_taxonomy,Web Development,flask
+CUSTOM:fastapi,FastAPI,,custom_tech_taxonomy,Web Development,fastapi; fast api
+key_2302,.NET,Visual Studio .NET,esco,Web Development,.net; dotnet; asp.net; .net core
+CUSTOM:html5,HTML5,,custom_tech_taxonomy,Web Development,html; html5
+CUSTOM:css3,CSS3,,custom_tech_taxonomy,Web Development,css; css3; tailwind
+CUSTOM:microservices,Microservices,,custom_tech_taxonomy,Web Development,microservices; microservice
+CUSTOM:restful_api,RESTful API,,custom_tech_taxonomy,Web Development,rest api; restful api; rest apis; graphql
+CUSTOM:cybersecurity,Cybersecurity,,custom_tech_taxonomy,Cybersecurity,cybersecurity; cyber security; information security; infosec
+CUSTOM:siem,SIEM,,custom_tech_taxonomy,Cybersecurity,siem; splunk; soc
+CUSTOM:penetration_testing,Penetration Testing,,custom_tech_taxonomy,Cybersecurity,penetration testing; pentest; vapt; owasp
+CUSTOM:iam,IAM,,custom_tech_taxonomy,Cybersecurity,iam; identity and access management; zero trust
+key_7709,Selenium,tools for ICT test automation,esco,DevOps,selenium; playwright; cypress
+CUSTOM:sap,SAP,,custom_tech_taxonomy,Enterprise Systems,sap; sap abap; sap hana
+CUSTOM:salesforce,Salesforce,,custom_tech_taxonomy,Enterprise Systems,salesforce; apex
+key_11583,Agile,ICT project management methodologies,esco,Methodology,agile; scrum; jira
