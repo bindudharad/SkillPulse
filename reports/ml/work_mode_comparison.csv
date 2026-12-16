@@ -1,0 +1,5 @@
+algorithm,macro_f1,weighted_f1,top1_accuracy,hybrid_f1,remote_f1
+LGBMClassifier_Balanced,0.5189,0.8015,0.7605,0.4756,0.2188
+RandomForest_Balanced,0.5138,0.8013,0.767,0.4635,0.2141
+LogisticRegression_Balanced,0.4672,0.7468,0.6825,0.4287,0.1663
+DummyClassifier,0.3085,0.7971,0.8613,0.0,0.0

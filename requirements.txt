@@ -2,8 +2,11 @@
 pandas>=2.1.0
 numpy>=1.26.0
 openpyxl>=3.1.2
-pyarrow>=14.0.0
+pyarrow>=18.0.0
 scikit-learn>=1.4.0
+lightgbm>=4.1.0
+xgboost>=2.0.0
+joblib>=1.4.0
 scipy>=1.11.0
 statsmodels>=0.14.0
 matplotlib>=3.8.0
@@ -13,3 +16,4 @@ jupyter>=1.0.0
 flask>=3.0.0
 flask-cors>=4.0.0
 pytest>=8.0.0
+pytest-asyncio>=0.24.0

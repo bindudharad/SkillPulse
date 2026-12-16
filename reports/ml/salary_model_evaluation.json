@@ -1,0 +1,614 @@
+{
+  "model_name": "salary_predictor",
+  "model_version": "1.1.0",
+  "best_algorithm": "XGBRegressor_Tuned",
+  "training_timestamp_utc": "2026-12-15T23:54:18Z",
+  "data_summary": {
+    "disclosed_raw": 6376,
+    "after_exact_dedup": 6304,
+    "train_clean_1_60_lpa": 5032,
+    "test_clean_1_60_lpa": 1253,
+    "test_unfiltered_all": 1257,
+    "group_overlap_count": 0
+  },
+  "cv_comparison": [
+    {
+      "algorithm": "DummyRegressor",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 7.2846,
+      "rmse_lpa": 9.7694,
+      "r2": -0.0928,
+      "mdae_lpa": 5.5,
+      "mape_pct": 94.33,
+      "within_20pct_rate": 11.17,
+      "within_3lpa_rate": 20.89,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "Ridge",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 3.8042,
+      "rmse_lpa": 6.1909,
+      "r2": 0.5612,
+      "mdae_lpa": 2.0915,
+      "mape_pct": 41.06,
+      "within_20pct_rate": 39.88,
+      "within_3lpa_rate": 61.57,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "ElasticNet",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 4.0186,
+      "rmse_lpa": 6.5094,
+      "r2": 0.5149,
+      "mdae_lpa": 2.214,
+      "mape_pct": 43.58,
+      "within_20pct_rate": 36.27,
+      "within_3lpa_rate": 59.46,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "RandomForestRegressor",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 3.6015,
+      "rmse_lpa": 5.9096,
+      "r2": 0.6001,
+      "mdae_lpa": 1.8313,
+      "mape_pct": 39.23,
+      "within_20pct_rate": 42.95,
+      "within_3lpa_rate": 62.82,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "HistGradientBoostingRegressor",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 3.6013,
+      "rmse_lpa": 5.8703,
+      "r2": 0.6054,
+      "mdae_lpa": 1.8135,
+      "mape_pct": 39.45,
+      "within_20pct_rate": 42.71,
+      "within_3lpa_rate": 63.0,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "LGBMRegressor",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 3.5987,
+      "rmse_lpa": 5.8765,
+      "r2": 0.6046,
+      "mdae_lpa": 1.8213,
+      "mape_pct": 39.37,
+      "within_20pct_rate": 41.71,
+      "within_3lpa_rate": 62.52,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "XGBRegressor",
+      "stage": "5fold_group_cv_default",
+      "mae_lpa": 3.5837,
+      "rmse_lpa": 5.8475,
+      "r2": 0.6085,
+      "mdae_lpa": 1.8018,
+      "mape_pct": 39.08,
+      "within_20pct_rate": 42.69,
+      "within_3lpa_rate": 63.33,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "LGBMRegressor_Tuned",
+      "stage": "5fold_group_cv_tuned",
+      "mae_lpa": 3.5655,
+      "rmse_lpa": 5.8302,
+      "r2": 0.6108,
+      "mdae_lpa": 1.7927,
+      "mape_pct": 39.08,
+      "within_20pct_rate": 42.85,
+      "within_3lpa_rate": 63.1,
+      "n_samples": 5032
+    },
+    {
+      "algorithm": "XGBRegressor_Tuned",
+      "stage": "5fold_group_cv_tuned",
+      "mae_lpa": 3.5509,
+      "rmse_lpa": 5.7928,
+      "r2": 0.6158,
+      "mdae_lpa": 1.8024,
+      "mape_pct": 38.68,
+      "within_20pct_rate": 43.14,
+      "within_3lpa_rate": 63.35,
+      "n_samples": 5032
+    }
+  ],
+  "test_metrics": {
+    "mae_lpa": 3.773,
+    "rmse_lpa": 6.1689,
+    "r2": 0.6114,
+    "mdae_lpa": 1.9752,
+    "mape_pct": 36.97,
+    "within_20pct_rate": 41.34,
+    "within_3lpa_rate": 61.61,
+    "n_samples": 1253
+  },
+  "test_metrics_unfiltered": {
+    "mae_lpa": 3.8366,
+    "rmse_lpa": 6.3577,
+    "r2": 0.6041,
+    "mdae_lpa": 1.9832,
+    "mape_pct": 37.01,
+    "within_20pct_rate": 41.27,
+    "within_3lpa_rate": 61.42,
+    "n_samples": 1257
+  },
+  "interval_calibration": {
+    "method": "OOF log1p conformal residual quantiles (10th/90th)",
+    "nominal_coverage_pct": 80.0,
+    "empirical_test_coverage_pct": 78.93,
+    "log_residual_q10": -0.42061,
+    "log_residual_q90": 0.46018,
+    "calibrated": true
+  },
+  "subgroups": {
+    "by_role_category": [
+      {
+        "role_category": "Software Engineer",
+        "mae_lpa": 3.2485,
+        "rmse_lpa": 5.3765,
+        "r2": 0.5742,
+        "mdae_lpa": 1.6243,
+        "mape_pct": 37.93,
+        "within_20pct_rate": 39.06,
+        "within_3lpa_rate": 66.5,
+        "n_samples": 594
+      },
+      {
+        "role_category": "QA / Test Engineer",
+        "mae_lpa": 3.3695,
+        "rmse_lpa": 6.5656,
+        "r2": 0.532,
+        "mdae_lpa": 1.3907,
+        "mape_pct": 31.04,
+        "within_20pct_rate": 34.55,
+        "within_3lpa_rate": 68.18,
+        "n_samples": 110
+      },
+      {
+        "role_category": "Technical Lead / Architect",
+        "mae_lpa": 5.2776,
+        "rmse_lpa": 7.7975,
+        "r2": 0.5665,
+        "mdae_lpa": 3.4845,
+        "mape_pct": 49.32,
+        "within_20pct_rate": 50.96,
+        "within_3lpa_rate": 47.12,
+        "n_samples": 104
+      },
+      {
+        "role_category": "Full Stack Developer",
+        "mae_lpa": 3.4431,
+        "rmse_lpa": 5.2932,
+        "r2": 0.3568,
+        "mdae_lpa": 2.1859,
+        "mape_pct": 25.93,
+        "within_20pct_rate": 56.18,
+        "within_3lpa_rate": 65.17,
+        "n_samples": 89
+      },
+      {
+        "role_category": "Data Engineer",
+        "mae_lpa": 4.5271,
+        "rmse_lpa": 7.515,
+        "r2": 0.1268,
+        "mdae_lpa": 1.7005,
+        "mape_pct": 24.47,
+        "within_20pct_rate": 58.82,
+        "within_3lpa_rate": 54.41,
+        "n_samples": 68
+      },
+      {
+        "role_category": "Other Tech",
+        "mae_lpa": 4.9274,
+        "rmse_lpa": 7.4957,
+        "r2": 0.5292,
+        "mdae_lpa": 3.212,
+        "mape_pct": 44.89,
+        "within_20pct_rate": 31.82,
+        "within_3lpa_rate": 48.48,
+        "n_samples": 66
+      },
+      {
+        "role_category": "IT Support / Sysadmin",
+        "mae_lpa": 2.0961,
+        "rmse_lpa": 3.8255,
+        "r2": 0.5984,
+        "mdae_lpa": 1.1707,
+        "mape_pct": 46.16,
+        "within_20pct_rate": 43.48,
+        "within_3lpa_rate": 82.61,
+        "n_samples": 46
+      },
+      {
+        "role_category": "DevOps / Cloud Engineer",
+        "mae_lpa": 4.3742,
+        "rmse_lpa": 6.8953,
+        "r2": 0.4485,
+        "mdae_lpa": 2.3456,
+        "mape_pct": 29.23,
+        "within_20pct_rate": 50.0,
+        "within_3lpa_rate": 55.88,
+        "n_samples": 34
+      },
+      {
+        "role_category": "Backend Developer",
+        "mae_lpa": 4.6665,
+        "rmse_lpa": 6.1073,
+        "r2": 0.5656,
+        "mdae_lpa": 4.5717,
+        "mape_pct": 28.64,
+        "within_20pct_rate": 31.03,
+        "within_3lpa_rate": 41.38,
+        "n_samples": 29
+      },
+      {
+        "role_category": "Frontend Developer",
+        "mae_lpa": 4.0753,
+        "rmse_lpa": 5.507,
+        "r2": 0.6315,
+        "mdae_lpa": 2.7263,
+        "mape_pct": 42.44,
+        "within_20pct_rate": 36.36,
+        "within_3lpa_rate": 63.64,
+        "n_samples": 22
+      },
+      {
+        "role_category": "Security Engineer",
+        "mae_lpa": 3.9769,
+        "rmse_lpa": 5.3423,
+        "r2": 0.5895,
+        "mdae_lpa": 2.9119,
+        "mape_pct": 44.42,
+        "within_20pct_rate": 21.05,
+        "within_3lpa_rate": 57.89,
+        "n_samples": 19
+      },
+      {
+        "role_category": "Data Analyst",
+        "mae_lpa": 4.3955,
+        "rmse_lpa": 5.7327,
+        "r2": 0.5906,
+        "mdae_lpa": 3.1379,
+        "mape_pct": 37.68,
+        "within_20pct_rate": 43.75,
+        "within_3lpa_rate": 50.0,
+        "n_samples": 16
+      }
+    ],
+    "by_experience_band": [
+      {
+        "experience_band": "3-5 yrs",
+        "mae_lpa": 3.6409,
+        "rmse_lpa": 5.6852,
+        "r2": 0.4121,
+        "mdae_lpa": 2.2007,
+        "mape_pct": 37.11,
+        "within_20pct_rate": 42.04,
+        "within_3lpa_rate": 60.12,
+        "n_samples": 509
+      },
+      {
+        "experience_band": "0-2 yrs",
+        "mae_lpa": 1.5763,
+        "rmse_lpa": 3.0558,
+        "r2": 0.3306,
+        "mdae_lpa": 0.8859,
+        "mape_pct": 35.34,
+        "within_20pct_rate": 39.37,
+        "within_3lpa_rate": 88.79,
+        "n_samples": 348
+      },
+      {
+        "experience_band": "6-8 yrs",
+        "mae_lpa": 5.2298,
+        "rmse_lpa": 7.3323,
+        "r2": 0.2703,
+        "mdae_lpa": 3.6849,
+        "mape_pct": 41.58,
+        "within_20pct_rate": 42.44,
+        "within_3lpa_rate": 42.8,
+        "n_samples": 271
+      },
+      {
+        "experience_band": "9-12 yrs",
+        "mae_lpa": 6.0282,
+        "rmse_lpa": 8.5175,
+        "r2": 0.2707,
+        "mdae_lpa": 4.243,
+        "mape_pct": 28.4,
+        "within_20pct_rate": 44.86,
+        "within_3lpa_rate": 37.38,
+        "n_samples": 107
+      },
+      {
+        "experience_band": "13+ yrs",
+        "mae_lpa": 14.6353,
+        "rmse_lpa": 17.7171,
+        "r2": -0.9065,
+        "mdae_lpa": 12.0097,
+        "mape_pct": 46.36,
+        "within_20pct_rate": 22.22,
+        "within_3lpa_rate": 5.56,
+        "n_samples": 18
+      }
+    ],
+    "by_city_tier": [
+      {
+        "city_tier_clean": "Other Cities",
+        "mae_lpa": 2.0027,
+        "rmse_lpa": 4.4668,
+        "r2": 0.7277,
+        "mdae_lpa": 0.896,
+        "mape_pct": 25.38,
+        "within_20pct_rate": 58.82,
+        "within_3lpa_rate": 85.88,
+        "n_samples": 255
+      },
+      {
+        "city_tier_clean": "Hyderabad",
+        "mae_lpa": 4.7045,
+        "rmse_lpa": 6.9648,
+        "r2": 0.5536,
+        "mdae_lpa": 2.9661,
+        "mape_pct": 34.74,
+        "within_20pct_rate": 37.97,
+        "within_3lpa_rate": 50.8,
+        "n_samples": 187
+      },
+      {
+        "city_tier_clean": "Bengaluru",
+        "mae_lpa": 5.4158,
+        "rmse_lpa": 8.3082,
+        "r2": 0.4504,
+        "mdae_lpa": 3.554,
+        "mape_pct": 35.12,
+        "within_20pct_rate": 35.37,
+        "within_3lpa_rate": 43.9,
+        "n_samples": 164
+      },
+      {
+        "city_tier_clean": "Pune",
+        "mae_lpa": 3.2951,
+        "rmse_lpa": 4.776,
+        "r2": 0.726,
+        "mdae_lpa": 1.8157,
+        "mape_pct": 31.81,
+        "within_20pct_rate": 36.05,
+        "within_3lpa_rate": 59.18,
+        "n_samples": 147
+      },
+      {
+        "city_tier_clean": "Chennai",
+        "mae_lpa": 3.2933,
+        "rmse_lpa": 4.7312,
+        "r2": 0.6633,
+        "mdae_lpa": 2.1803,
+        "mape_pct": 30.71,
+        "within_20pct_rate": 43.48,
+        "within_3lpa_rate": 60.0,
+        "n_samples": 115
+      },
+      {
+        "city_tier_clean": "Noida",
+        "mae_lpa": 4.2264,
+        "rmse_lpa": 5.9321,
+        "r2": 0.7086,
+        "mdae_lpa": 2.5566,
+        "mape_pct": 41.34,
+        "within_20pct_rate": 28.12,
+        "within_3lpa_rate": 53.12,
+        "n_samples": 64
+      },
+      {
+        "city_tier_clean": "Not Specified",
+        "mae_lpa": 7.674,
+        "rmse_lpa": 10.5832,
+        "r2": 0.159,
+        "mdae_lpa": 4.6594,
+        "mape_pct": 88.65,
+        "within_20pct_rate": 24.19,
+        "within_3lpa_rate": 33.87,
+        "n_samples": 62
+      },
+      {
+        "city_tier_clean": "Gurugram",
+        "mae_lpa": 5.3708,
+        "rmse_lpa": 6.9756,
+        "r2": 0.3266,
+        "mdae_lpa": 3.4627,
+        "mape_pct": 71.72,
+        "within_20pct_rate": 26.0,
+        "within_3lpa_rate": 46.0,
+        "n_samples": 50
+      },
+      {
+        "city_tier_clean": "Ahmedabad",
+        "mae_lpa": 1.8774,
+        "rmse_lpa": 2.813,
+        "r2": 0.6794,
+        "mdae_lpa": 1.2048,
+        "mape_pct": 29.11,
+        "within_20pct_rate": 41.67,
+        "within_3lpa_rate": 83.33,
+        "n_samples": 24
+      },
+      {
+        "city_tier_clean": "Mumbai",
+        "mae_lpa": 3.8874,
+        "rmse_lpa": 6.2478,
+        "r2": 0.396,
+        "mdae_lpa": 1.9498,
+        "mape_pct": 63.11,
+        "within_20pct_rate": 39.13,
+        "within_3lpa_rate": 65.22,
+        "n_samples": 23
+      },
+      {
+        "city_tier_clean": "Kolkata",
+        "mae_lpa": 3.7053,
+        "rmse_lpa": 5.8622,
+        "r2": 0.7411,
+        "mdae_lpa": 1.866,
+        "mape_pct": 36.39,
+        "within_20pct_rate": 33.33,
+        "within_3lpa_rate": 66.67,
+        "n_samples": 21
+      },
+      {
+        "city_tier_clean": "Thane",
+        "mae_lpa": 2.2215,
+        "rmse_lpa": 3.0799,
+        "r2": 0.65,
+        "mdae_lpa": 1.17,
+        "mape_pct": 38.46,
+        "within_20pct_rate": 35.0,
+        "within_3lpa_rate": 80.0,
+        "n_samples": 20
+      },
+      {
+        "city_tier_clean": "Navi Mumbai",
+        "mae_lpa": 4.6088,
+        "rmse_lpa": 8.0532,
+        "r2": 0.4012,
+        "mdae_lpa": 1.7526,
+        "mape_pct": 40.83,
+        "within_20pct_rate": 33.33,
+        "within_3lpa_rate": 66.67,
+        "n_samples": 18
+      },
+      {
+        "city_tier_clean": "Nashik",
+        "mae_lpa": 1.4754,
+        "rmse_lpa": 3.7165,
+        "r2": 0.166,
+        "mdae_lpa": 0.5288,
+        "mape_pct": 19.13,
+        "within_20pct_rate": 62.5,
+        "within_3lpa_rate": 93.75,
+        "n_samples": 16
+      },
+      {
+        "city_tier_clean": "Kochi",
+        "mae_lpa": 2.341,
+        "rmse_lpa": 3.3814,
+        "r2": 0.8187,
+        "mdae_lpa": 2.1924,
+        "mape_pct": 29.14,
+        "within_20pct_rate": 60.0,
+        "within_3lpa_rate": 66.67,
+        "n_samples": 15
+      }
+    ]
+  },
+  "top_feature_importances": [
+    {
+      "feature": "fresher_experience_indicator",
+      "importance": 0.07352
+    },
+    {
+      "feature": "experience_midpoint",
+      "importance": 0.04576
+    },
+    {
+      "feature": "min_experience_yrs",
+      "importance": 0.03583
+    },
+    {
+      "feature": "dom_other_technical",
+      "importance": 0.01538
+    },
+    {
+      "feature": "dom_programming_languages",
+      "importance": 0.01501
+    },
+    {
+      "feature": "max_experience_yrs",
+      "importance": 0.01408
+    },
+    {
+      "feature": "city_tier_clean_Hyderabad",
+      "importance": 0.01393
+    },
+    {
+      "feature": "work_mode_Onsite",
+      "importance": 0.00861
+    },
+    {
+      "feature": "city_tier_clean_Other Cities",
+      "importance": 0.00609
+    },
+    {
+      "feature": "skill:NORM:plumbing",
+      "importance": 0.00538
+    },
+    {
+      "feature": "city_bucket_not specified",
+      "importance": 0.00495
+    },
+    {
+      "feature": "city_bucket_ahmedabad",
+      "importance": 0.00479
+    },
+    {
+      "feature": "dom_machine_learning",
+      "importance": 0.00468
+    },
+    {
+      "feature": "dom_artificial_intelligence",
+      "importance": 0.00463
+    },
+    {
+      "feature": "skill:NORM:qc",
+      "importance": 0.00459
+    },
+    {
+      "feature": "skill:key_13001",
+      "importance": 0.00444
+    },
+    {
+      "feature": "skill:key_9876",
+      "importance": 0.00444
+    },
+    {
+      "feature": "skill:NORM:android_application_development",
+      "importance": 0.00438
+    },
+    {
+      "feature": "skill:NORM:express",
+      "importance": 0.00435
+    },
+    {
+      "feature": "skill:NORM:hibernate",
+      "importance": 0.00414
+    },
+    {
+      "feature": "skill:NORM:quality_control",
+      "importance": 0.00409
+    },
+    {
+      "feature": "skill:NORM:sheet_metal",
+      "importance": 0.00406
+    },
+    {
+      "feature": "work_mode_Hybrid",
+      "importance": 0.00405
+    },
+    {
+      "feature": "skill:NORM:electrical_works",
+      "importance": 0.00404
+    },
+    {
+      "feature": "skill:key_8012",
+      "importance": 0.00404
+    }
+  ]
+}

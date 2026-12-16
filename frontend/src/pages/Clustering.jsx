@@ -58,8 +58,8 @@ export default function Clustering() {
       <article className="neu-card">
         <div className="card-head">
           <div>
-            <div className="card-title">Interactive Skill Cluster Visualization</div>
-            <div className="card-sub">Role Breadth (x) vs Demand Share % (y) · Bubble size proportional to unique job postings</div>
+            <div className="card-title">Skill Demand vs Role Coverage</div>
+            <div className="card-sub">Interactive K-Means skill clustering · Bubble size proportional to unique job postings</div>
           </div>
           {selectedCluster !== "" && (
             <button type="button" className="secondary-btn" onClick={() => setSelectedCluster("")}>
@@ -67,14 +67,58 @@ export default function Clustering() {
             </button>
           )}
         </div>
-        <ResponsiveContainer width="100%" height={370}>
-          <ScatterChart margin={{ top: 14, right: 24, bottom: 16, left: 10 }}>
+        <ResponsiveContainer width="100%" height={390}>
+          <ScatterChart margin={{ top: 14, right: 24, bottom: 20, left: 14 }}>
             <CartesianGrid strokeDasharray="4 6" stroke="#d5dce7" />
-            <XAxis type="number" dataKey="role_breadth" name="Role Breadth" unit=" roles" tick={{ fontSize: 12, fill: "#778397" }} />
-            <YAxis type="number" dataKey="demand_pct" name="Demand Share" unit="%" tick={{ fontSize: 12, fill: "#778397" }} />
+            <XAxis
+              type="number"
+              dataKey="role_breadth"
+              name="Number of Job Roles Requiring the Skill"
+              allowDecimals={false}
+              height={54}
+              tick={{ fontSize: 12, fill: "#778397" }}
+              tickLine={{ stroke: "#4a4a55" }}
+              axisLine={{ stroke: "#4a4a55" }}
+              label={{
+                value: "Number of Job Roles Requiring the Skill",
+                position: "insideBottom",
+                offset: 6,
+                style: {
+                  fill: "#edebe6",
+                  fontSize: 12,
+                  fontWeight: 500,
+                  letterSpacing: "0.02em",
+                  textAnchor: "middle",
+                },
+              }}
+            />
+            <YAxis
+              type="number"
+              dataKey="demand_pct"
+              name="Job Demand Percentage"
+              unit="%"
+              width={72}
+              tick={{ fontSize: 12, fill: "#778397" }}
+              tickFormatter={(val) => Number(Number(val).toFixed(2))}
+              tickLine={{ stroke: "#4a4a55" }}
+              axisLine={{ stroke: "#4a4a55" }}
+              label={{
+                value: "Job Demand Percentage (%)",
+                angle: -90,
+                position: "insideLeft",
+                offset: 8,
+                style: {
+                  fill: "#edebe6",
+                  fontSize: 12,
+                  fontWeight: 500,
+                  letterSpacing: "0.02em",
+                  textAnchor: "middle",
+                },
+              }}
+            />
             <ZAxis type="number" dataKey="job_count" range={[45, 420]} name="Job Postings" />
             <Tooltip contentStyle={{ background: "#f4f7fc", border: "1px solid #d5dce7", borderRadius: 12 }} />
-            <Legend />
+            <Legend wrapperStyle={{ paddingTop: 10 }} />
             {Object.entries(grouped).map(([cid, grp], idx) => (
               <Scatter key={cid} name={grp.label} data={grp.points} fill={CLUSTER_COLORS[idx % CLUSTER_COLORS.length]} />
             ))}

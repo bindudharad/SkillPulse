@@ -1,0 +1,10 @@
+algorithm,stage,mae_lpa,rmse_lpa,r2,mdae_lpa,mape_pct,within_20pct_rate,within_3lpa_rate,n_samples
+XGBRegressor_Tuned,5fold_group_cv_tuned,3.5509,5.7928,0.6158,1.8024,38.68,43.14,63.35,5032
+LGBMRegressor_Tuned,5fold_group_cv_tuned,3.5655,5.8302,0.6108,1.7927,39.08,42.85,63.1,5032
+XGBRegressor,5fold_group_cv_default,3.5837,5.8475,0.6085,1.8018,39.08,42.69,63.33,5032
+HistGradientBoostingRegressor,5fold_group_cv_default,3.6013,5.8703,0.6054,1.8135,39.45,42.71,63.0,5032
+LGBMRegressor,5fold_group_cv_default,3.5987,5.8765,0.6046,1.8213,39.37,41.71,62.52,5032
+RandomForestRegressor,5fold_group_cv_default,3.6015,5.9096,0.6001,1.8313,39.23,42.95,62.82,5032
+Ridge,5fold_group_cv_default,3.8042,6.1909,0.5612,2.0915,41.06,39.88,61.57,5032
+ElasticNet,5fold_group_cv_default,4.0186,6.5094,0.5149,2.214,43.58,36.27,59.46,5032
+DummyRegressor,5fold_group_cv_default,7.2846,9.7694,-0.0928,5.5,94.33,11.17,20.89,5032

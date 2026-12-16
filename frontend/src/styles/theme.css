@@ -1,61 +1,86 @@
-/* SkillPulse Complete Design System Tokens — Light Neumorphism + Typography + Motion */
+/* SkillPulse × Plumbline Editorial-Architectural Design System Tokens */
 
 :root {
-  /* Core Palette (from reference template) */
-  --bg: #e9eef5;
-  --surface: #e9eef5;
-  --surface-elevated: #eff3f9;
-  --ink: #202b3b;
-  --ink-soft: #425067;
-  --muted: #778397;
-  --muted-light: #8d99ac;
+  /* Core Plumbline Dark Palette */
+  --color-carbon: #0c0c0e;
+  --color-ink: #0c0c0e;
+  --color-panel: #17171a;
+  --color-raised: #212126;
+  --color-bone: #edebe6;
+  --color-ash: #9b9aa1;
+  --color-line: #2e2e34;
+  --color-paper: #eceae4;
 
-  /* Brand & Data Visualization Accents */
-  --blue: #547bf3;
-  --blue2: #7c9aff;
-  --violet: #8d79ed;
-  --mint: #62cbb8;
-  --mint-deep: #3ea896;
-  --coral: #d18b78;
-  --amber: #d99b43;
-  --gradient-brand: linear-gradient(135deg, #547bf3 0%, #8d79ed 100%);
+  /* Brand & Interactive Accents */
+  --color-accent-brand: #4b3fd1;
+  --color-iris: #a39cff;
+  --color-iris-hover: #a9a2f7;
 
-  /* Neumorphic Dual Shadows */
-  --shadow-dark: #c7ced9;
-  --shadow-light: #ffffff;
-  --raised: 12px 12px 26px var(--shadow-dark), -12px -12px 26px var(--shadow-light);
-  --raised-hover: 16px 17px 32px #c3cbd7, -14px -14px 30px var(--shadow-light);
-  --raised-sm: 7px 7px 15px var(--shadow-dark), -7px -7px 15px var(--shadow-light);
-  --inset: inset 6px 6px 12px var(--shadow-dark), inset -6px -6px 12px var(--shadow-light);
-  --inset-sm: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light);
+  /* Semantic / Severity & Data Colors */
+  --color-blocking: #ff6a5c;
+  --color-major: #f0a03c;
+  --color-minor: #74a7f0;
+  --color-ok: #3dc48a;
+
+  /* Semantic Aliases for Existing SkillPulse Components (Zero Breaking Changes) */
+  --bg: var(--color-carbon);
+  --surface: var(--color-panel);
+  --surface-elevated: var(--color-raised);
+  --ink: var(--color-bone);
+  --ink-soft: rgba(237, 235, 230, 0.78);
+  --muted: var(--color-ash);
+  --muted-light: rgba(155, 154, 161, 0.75);
+
+  --blue: var(--color-iris);
+  --blue2: #74a7f0;
+  --violet: var(--color-accent-brand);
+  --mint: var(--color-ok);
+  --mint-deep: #3dc48a;
+  --coral: var(--color-blocking);
+  --amber: var(--color-major);
+  --gradient-brand: linear-gradient(90deg, #4b3fd1 0%, #a39cff 65%, #3dc48a 100%);
+
+  /* Architectural Shadows & Hairline Depth */
+  --shadow-dark: rgba(0, 0, 0, 0.55);
+  --shadow-light: rgba(255, 255, 255, 0.04);
+  --raised: 0 20px 44px -20px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --raised-hover: 0 28px 56px -20px rgba(0, 0, 0, 0.88), 0 0 0 1px rgba(163, 156, 255, 0.35);
+  --raised-sm: 0 10px 24px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --inset: inset 0 1px 3px rgba(0, 0, 0, 0.65), inset 0 0 0 1px var(--color-line);
+  --inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.55), inset 0 0 0 1px var(--color-line);
+  --paper-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 30px 60px -20px rgba(0, 0, 0, 0.7), 0 12px 24px -12px rgba(0, 0, 0, 0.6);
 
   /* Radii & Spacing */
-  --radius: 26px;
-  --radius-md: 20px;
-  --radius-sm: 14px;
+  --radius: 16px;
+  --radius-md: 12px;
+  --radius-sm: 10px;
   --radius-pill: 999px;
 
-  /* Typography Scale (responsive clamp) */
-  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: "Manrope", "DM Sans", sans-serif;
-  --fs-hero: clamp(42px, 6vw, 88px);
-  --fs-section: clamp(30px, 3.6vw, 50px);
-  --fs-kpi: clamp(32px, 2.8vw, 46px);
-  --fs-card-title: clamp(16px, 1.25vw, 19px);
-  --fs-body: clamp(15px, 1.05vw, 17px);
-  --fs-label: 11.5px;
+  /* Typography Scale (Plumbline Exact Stack) */
+  --font-body: "Jost", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Jost", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Archivo", "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Motion Tokens (150-500ms snappy UI standard) */
+  --fs-hero: clamp(2.4rem, 5.4vw, 5.1rem);
+  --fs-section: clamp(2rem, 4.4vw, 3.85rem);
+  --fs-kpi: clamp(1.9rem, 2.7vw, 2.5rem);
+  --fs-card-title: clamp(1rem, 1.15vw, 1.125rem);
+  --fs-body: 0.9375rem;
+  --fs-label: 0.72rem;
+
+  /* Motion Tokens */
   --dur-fast: 160ms;
-  --dur-std: 260ms;
-  --dur-card: 400ms;
-  --dur-section: 480ms;
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-std: 300ms;
+  --dur-card: 500ms;
+  --dur-section: 800ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-strike: cubic-bezier(0.65, 0, 0.35, 1);
 
   /* Z-Index Layers */
   --z-ambient: -1;
   --z-base: 1;
-  --z-sticky: 20;
-  --z-drawer: 40;
+  --z-sticky: 40;
+  --z-drawer: 60;
   --z-progress: 100;
 }

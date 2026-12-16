@@ -1,0 +1,72 @@
+{
+  "updated_utc": "2026-12-15T23:54:18Z",
+  "models": {
+    "salary_predictor": {
+      "name": "salary_predictor",
+      "version": "1.1.0",
+      "algorithm": "XGBRegressor_Tuned",
+      "trained_utc": "2026-12-15T23:54:18Z",
+      "training_records": 5032,
+      "validation_method": "Outer 80/20 GroupShuffleSplit + Inner 5-fold GroupKFold on (company_name, normalized_title, normalized_city)",
+      "test_metrics": {
+        "mae_lpa": 3.773,
+        "rmse_lpa": 6.1689,
+        "r2": 0.6114,
+        "mdae_lpa": 1.9752,
+        "mape_pct": 36.97,
+        "within_20pct_rate": 41.34,
+        "within_3lpa_rate": 61.61,
+        "n_samples": 1253
+      },
+      "best_hyperparameters": {
+        "subsample": 0.75,
+        "reg_lambda": 1.0,
+        "n_estimators": 200,
+        "min_child_weight": 3,
+        "max_depth": 8,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.7
+      },
+      "artifact_path": "models/saved_models/salary_predictor.joblib",
+      "data_fingerprint": {
+        "jobs_cleaned_sha256": "89f659438b6a9a9d044fcfbbd4251eeb4ceaaaafef9b58871e2e3bf205ae43c2",
+        "job_skill_relationships_sha256": "d2abe390b58285c895f88c517c2ae97025f44ddfb97aaad3802122a17522b534"
+      },
+      "deployed": true
+    },
+    "work_mode_classifier": {
+      "name": "work_mode_classifier",
+      "version": "1.0.0-exp",
+      "algorithm": "LGBMClassifier_Balanced",
+      "trained_utc": "2026-12-14T16:02:27Z",
+      "training_records": 25950,
+      "test_metrics": {
+        "macro_f1": 0.5189,
+        "weighted_f1": 0.8015,
+        "top1_accuracy": 0.7605
+      },
+      "deployed": false,
+      "note": "Marked EXPERIMENTAL: severe class imbalance (86.1% Onsite, 11.0% Hybrid, 2.8% Remote) yields Macro-F1=0.5189 and Remote-F1=0.2188, below production gate (0.55/0.3)."
+    },
+    "role_classifier": {
+      "name": "role_classifier",
+      "version": "1.0.0",
+      "algorithm": "LGBMClassifier_Balanced",
+      "trained_utc": "2026-12-14T16:09:10Z",
+      "training_records": 25961,
+      "validation_method": "Outer 80/20 StratifiedGroupKFold + Inner 4-fold StratifiedGroupKFold grouped by (company_name, normalized_title); normalized_title strictly excluded from features",
+      "test_metrics": {
+        "macro_f1": 0.5663,
+        "weighted_f1": 0.6723,
+        "top1_accuracy": 0.6596,
+        "top3_accuracy": 0.9129
+      },
+      "artifact_path": "models/saved_models/role_classifier.joblib",
+      "data_fingerprint": {
+        "jobs_cleaned_sha256": "89f659438b6a9a9d044fcfbbd4251eeb4ceaaaafef9b58871e2e3bf205ae43c2",
+        "job_skill_relationships_sha256": "d2abe390b58285c895f88c517c2ae97025f44ddfb97aaad3802122a17522b534"
+      },
+      "deployed": true
+    }
+  }
+}

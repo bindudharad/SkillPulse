@@ -6,11 +6,11 @@ export default function CityComparisonChart({ data, height = 310 }) {
   return (
     <ResponsiveContainer width="100%" height={height}>
       <BarChart data={data} margin={{ top: 10, right: 18, left: 6, bottom: 32 }}>
-        <CartesianGrid strokeDasharray="4 6" stroke="#d5dce7" />
-        <XAxis dataKey="city" angle={-22} textAnchor="end" interval={0} tick={{ fontSize: 11.5, fill: "#202b3b" }} />
-        <YAxis tick={{ fontSize: 12, fill: "#778397" }} />
-        <Tooltip contentStyle={{ background: "#f4f7fc", border: "1px solid #d5dce7", borderRadius: 12 }} />
-        <Bar dataKey="job_count" name="Tech Job Postings" fill="#62cbb8" radius={[8, 8, 0, 0]} />
+        <CartesianGrid strokeDasharray="3 5" stroke="#2e2e34" />
+        <XAxis dataKey="city" angle={-22} textAnchor="end" interval={0} tick={{ fontSize: 11, fill: "#edebe6" }} />
+        <YAxis tick={{ fontSize: 11, fill: "#9b9aa1" }} />
+        <Tooltip contentStyle={{ background: "#17171a", border: "1px solid #2e2e34", borderRadius: 10, color: "#edebe6" }} />
+        <Bar dataKey="job_count" name="Tech Job Postings" fill="#3dc48a" radius={[6, 6, 0, 0]} />
       </BarChart>
     </ResponsiveContainer>
   );

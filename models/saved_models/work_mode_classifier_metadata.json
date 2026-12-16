@@ -1,0 +1,13 @@
+{
+  "model_name": "work_mode_classifier",
+  "model_version": "1.0.0-exp",
+  "best_algorithm": "LGBMClassifier_Balanced",
+  "training_timestamp_utc": "2026-12-14T16:02:27Z",
+  "deployment_recommended": false,
+  "deployment_decision_reason": "Marked EXPERIMENTAL: severe class imbalance (86.1% Onsite, 11.0% Hybrid, 2.8% Remote) yields Macro-F1=0.5189 and Remote-F1=0.2188, below production gate (0.55/0.3).",
+  "classes": [
+    "Hybrid",
+    "Onsite",
+    "Remote"
+  ]
+}

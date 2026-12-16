@@ -22,5 +22,10 @@ export const fetchRoleSkills = (params = {}) => api.get("/api/roles/skills", { p
 export const fetchRoleMatrix = () => api.get("/api/roles/matrix").then((r) => r.data);
 export const fetchSalaries = (params = {}) => api.get("/api/salaries", { params }).then((r) => r.data);
 export const fetchClusters = (params = {}) => api.get("/api/ml/skill-clusters", { params }).then((r) => r.data);
-export const fetchForecastStatus = () => api.get("/api/forecast/status").then((r) => r.data);
-export const fetchForecast = () => api.get("/api/forecast").then((r) => r.data);
+
+// Trained Supervised ML & Model Registry Endpoints
+export const fetchModelsStatus = () => api.get("/api/ml/models/status").then((r) => r.data);
+export const predictSalary = (payload) => api.post("/api/ml/predict-salary", payload).then((r) => r.data);
+export const fetchSalaryModelMetrics = () => api.get("/api/ml/salary-model/metrics").then((r) => r.data);
+export const predictRole = (payload) => api.post("/api/ml/predict-role", payload).then((r) => r.data);
+export const fetchRoleModelMetrics = () => api.get("/api/ml/role-model/metrics").then((r) => r.data);

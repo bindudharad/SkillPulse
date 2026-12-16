@@ -1,0 +1,98 @@
+{
+  "model_name": "work_mode_classifier",
+  "model_version": "1.0.0-exp",
+  "best_algorithm": "LGBMClassifier_Balanced",
+  "training_timestamp_utc": "2026-12-14T16:02:27Z",
+  "training_records": 25950,
+  "test_records": 6488,
+  "deployment_recommended": false,
+  "deployment_decision_reason": "Marked EXPERIMENTAL: severe class imbalance (86.1% Onsite, 11.0% Hybrid, 2.8% Remote) yields Macro-F1=0.5189 and Remote-F1=0.2188, below production gate (0.55/0.3).",
+  "comparison": [
+    {
+      "algorithm": "DummyClassifier",
+      "macro_f1": 0.3085,
+      "weighted_f1": 0.7971,
+      "top1_accuracy": 0.8613,
+      "hybrid_f1": 0.0,
+      "remote_f1": 0.0
+    },
+    {
+      "algorithm": "LogisticRegression_Balanced",
+      "macro_f1": 0.4672,
+      "weighted_f1": 0.7468,
+      "top1_accuracy": 0.6825,
+      "hybrid_f1": 0.4287,
+      "remote_f1": 0.1663
+    },
+    {
+      "algorithm": "RandomForest_Balanced",
+      "macro_f1": 0.5138,
+      "weighted_f1": 0.8013,
+      "top1_accuracy": 0.767,
+      "hybrid_f1": 0.4635,
+      "remote_f1": 0.2141
+    },
+    {
+      "algorithm": "LGBMClassifier_Balanced",
+      "macro_f1": 0.5189,
+      "weighted_f1": 0.8015,
+      "top1_accuracy": 0.7605,
+      "hybrid_f1": 0.4756,
+      "remote_f1": 0.2188
+    }
+  ],
+  "test_metrics": {
+    "macro_f1": 0.5189,
+    "weighted_f1": 0.8015,
+    "top1_accuracy": 0.7605,
+    "top3_accuracy": 1.0,
+    "macro_precision": 0.4901,
+    "macro_recall": 0.6487,
+    "n_samples": 6488,
+    "per_class": [
+      {
+        "class": "Hybrid",
+        "support": 716,
+        "precision": 0.3599,
+        "recall": 0.7011,
+        "f1": 0.4756
+      },
+      {
+        "class": "Onsite",
+        "support": 5588,
+        "precision": 0.9677,
+        "recall": 0.7777,
+        "f1": 0.8624
+      },
+      {
+        "class": "Remote",
+        "support": 184,
+        "precision": 0.1429,
+        "recall": 0.4674,
+        "f1": 0.2188
+      }
+    ],
+    "confusion_matrix": [
+      [
+        502,
+        107,
+        107
+      ],
+      [
+        833,
+        4346,
+        409
+      ],
+      [
+        60,
+        38,
+        86
+      ]
+    ],
+    "classes": [
+      "Hybrid",
+      "Onsite",
+      "Remote"
+    ]
+  }
+}

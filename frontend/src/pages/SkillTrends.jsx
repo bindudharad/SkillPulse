@@ -1,5 +1,4 @@
 import { useEffect, useState, useCallback } from "react";
-import { Info } from "lucide-react";
 import { fetchSkillTrends, fetchEmergingSkills } from "../api/client";
 import PageHeader from "../components/layout/PageHeader";
 import SkillSelector from "../components/filters/SkillSelector";
@@ -53,16 +52,6 @@ export default function SkillTrends() {
         description="Compare multi-board skill demand shares across observed Jobspiq snapshots (30-day rolling windows)."
         badge={`Attribution: ${trends.benchmark_attribution}`}
       />
-
-      <div className="notice-card warn-accent">
-        <Info size={20} color="var(--amber)" style={{ flexShrink: 0, marginTop: 2 }} />
-        <div>
-          <strong>Two-Point Snapshot Comparison — Not a Continuous Monthly Trend.</strong>{" "}
-          {trends.forecast_availability?.methodology_note} Available dates:{" "}
-          <strong>{trends.forecast_availability?.available_snapshots?.join(" vs ")}</strong> (14-day gap;{" "}
-          {trends.forecast_availability?.minimum_monthly_periods_required} monthly observations required for SARIMAX).
-        </div>
-      </div>
 
       <article className="neu-card">
         <div className="card-head">

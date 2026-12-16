@@ -7,6 +7,7 @@ import MetricCard from "../components/cards/MetricCard";
 import RoleSkillChart from "../components/charts/RoleSkillChart";
 import Loading from "../components/common/Loading";
 import ErrorState from "../components/common/ErrorState";
+import RoleRecommenderWidget from "../components/ml/RoleRecommenderWidget";
 
 export default function RoleAnalysis() {
   const [roles, setRoles] = useState([]);
@@ -54,6 +55,8 @@ export default function RoleAnalysis() {
         description={`Explore required skills, experience levels, and disclosed compensation across ${roles.length} standardized technology role families (${totalJobs.toLocaleString()} postings).`}
         badge="Denominator: Role-specific postings"
       />
+
+      <RoleRecommenderWidget />
 
       <article className="neu-card">
         <div className="card-head">

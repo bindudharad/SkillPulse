@@ -1,0 +1,57 @@
+{
+  "evaluated_utc": "2026-12-15T00:30:52Z",
+  "internal_test_n": 1253,
+  "external_src02_n": 2653,
+  "model_1a_full_context_with_company": {
+    "mae_lpa": 3.6631,
+    "rmse_lpa": 6.0417,
+    "r2": 0.6273,
+    "mdae_lpa": 1.811,
+    "mape_pct": 36.67,
+    "within_20pct_rate": 43.02,
+    "within_3lpa_rate": 62.33,
+    "n_samples": 1253
+  },
+  "model_1a_api_simulation_without_company": {
+    "mae_lpa": 3.8037,
+    "rmse_lpa": 6.1764,
+    "r2": 0.6105,
+    "mdae_lpa": 2.0199,
+    "mape_pct": 38.47,
+    "within_20pct_rate": 41.58,
+    "within_3lpa_rate": 60.57,
+    "n_samples": 1253
+  },
+  "model_1b_inference_pure": {
+    "mae_lpa": 3.7811,
+    "rmse_lpa": 6.1568,
+    "r2": 0.6129,
+    "mdae_lpa": 1.979,
+    "mape_pct": 37.55,
+    "within_20pct_rate": 43.1,
+    "within_3lpa_rate": 60.18,
+    "n_samples": 1253
+  },
+  "external_src02_model_1a": {
+    "mae_lpa": 5.2682,
+    "rmse_lpa": 7.3411,
+    "r2": 0.3837,
+    "mdae_lpa": 3.7826,
+    "mape_pct": 41.31,
+    "within_20pct_rate": 32.15,
+    "within_3lpa_rate": 39.58,
+    "n_samples": 2653
+  },
+  "external_src02_model_1b": {
+    "mae_lpa": 5.2913,
+    "rmse_lpa": 7.3861,
+    "r2": 0.3762,
+    "mdae_lpa": 3.7084,
+    "mape_pct": 41.41,
+    "within_20pct_rate": 32.45,
+    "within_3lpa_rate": 40.11,
+    "n_samples": 2653
+  },
+  "inference_pure_wins_api_sim": true,
+  "decision": "Model 1B (Inference-Pure) outperforms Model 1A under real user-facing API conditions (without company rating/reviews)."
+}

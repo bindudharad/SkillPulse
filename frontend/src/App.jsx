@@ -14,8 +14,8 @@ const RoleAnalysis = lazy(() => import("./pages/RoleAnalysis"));
 const SkillExplorer = lazy(() => import("./pages/SkillExplorer"));
 const SalaryInsights = lazy(() => import("./pages/SalaryInsights"));
 const Clustering = lazy(() => import("./pages/Clustering"));
-const Forecasting = lazy(() => import("./pages/Forecasting"));
 const DataSources = lazy(() => import("./pages/DataSources"));
+const ModelPerformance = lazy(() => import("./pages/ModelPerformance"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 export default function App() {
@@ -39,7 +39,7 @@ export default function App() {
                   <Route path="/cities" element={<Navigate to="/geography" replace />} />
                   <Route path="/salaries" element={<SalaryInsights />} />
                   <Route path="/clustering" element={<Clustering />} />
-                  <Route path="/forecasting" element={<Forecasting />} />
+                  <Route path="/models" element={<ModelPerformance />} />
                   <Route path="/sources" element={<DataSources />} />
                   <Route path="*" element={<NotFound />} />
                 </Routes>

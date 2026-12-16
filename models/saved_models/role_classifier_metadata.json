@@ -1,0 +1,86 @@
+{
+  "model_name": "role_classifier",
+  "model_version": "1.0.0",
+  "best_algorithm": "LGBMClassifier_Balanced",
+  "training_timestamp_utc": "2026-12-14T16:09:10Z",
+  "random_state": 42,
+  "target_column": "role_category",
+  "num_classes": 19,
+  "classes": [
+    "AI Trainer / Data Labeler",
+    "Backend Developer",
+    "Business Analyst",
+    "Data Analyst",
+    "Data Engineer",
+    "Data Scientist",
+    "Database Administrator",
+    "DevOps / Cloud Engineer",
+    "Frontend Developer",
+    "Full Stack Developer",
+    "IT Support / Sysadmin",
+    "ML / AI Engineer",
+    "Mobile Developer",
+    "Other Tech",
+    "Product Manager",
+    "QA / Test Engineer",
+    "Security Engineer",
+    "Software Engineer",
+    "Technical Lead / Architect"
+  ],
+  "probabilities_calibrated": false,
+  "training_records": 25961,
+  "test_records": 6477,
+  "validation_strategy": "Outer 80/20 StratifiedGroupKFold + Inner 4-fold StratifiedGroupKFold grouped by (company_name, normalized_title); normalized_title strictly excluded from features",
+  "feature_schema": {
+    "numeric_columns": [
+      "min_experience_yrs",
+      "max_experience_yrs",
+      "experience_midpoint",
+      "skill_count",
+      "dom_artificial_intelligence_share",
+      "dom_business_intelligence_share",
+      "dom_cloud_computing_share",
+      "dom_cybersecurity_share",
+      "dom_data_science_share",
+      "dom_database_share",
+      "dom_deep_learning_share",
+      "dom_devops_share",
+      "dom_enterprise_systems_share",
+      "dom_machine_learning_share",
+      "dom_other_technical_share",
+      "dom_programming_languages_share",
+      "dom_web_development_share"
+    ],
+    "categorical_columns": [
+      "work_mode"
+    ],
+    "text_columns": [
+      "skill_tokens"
+    ]
+  },
+  "domains": [
+    "Artificial Intelligence",
+    "Business Intelligence",
+    "Cloud Computing",
+    "Cybersecurity",
+    "Data Science",
+    "Database",
+    "Deep Learning",
+    "DevOps",
+    "Enterprise Systems",
+    "Machine Learning",
+    "Other Technical",
+    "Programming Languages",
+    "Web Development"
+  ],
+  "valid_work_modes": [
+    "Hybrid",
+    "Onsite",
+    "Remote"
+  ],
+  "data_fingerprint": {
+    "jobs_cleaned_sha256": "89f659438b6a9a9d044fcfbbd4251eeb4ceaaaafef9b58871e2e3bf205ae43c2",
+    "job_skill_relationships_sha256": "d2abe390b58285c895f88c517c2ae97025f44ddfb97aaad3802122a17522b534"
+  },
+  "leakage_safeguard": "normalized_title is excluded from feature_cols to prevent rule-based target leakage."
+}

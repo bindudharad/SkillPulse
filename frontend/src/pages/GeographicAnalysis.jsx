@@ -72,8 +72,8 @@ export default function GeographicAnalysis() {
         <article className="neu-card">
           <div className="card-head">
             <div>
-              <div className="card-title">Interactive India Tech Hiring Map</div>
-              <div className="card-sub">Click or hover any verified city coordinate marker to inspect</div>
+              <div className="card-title">Geocoded City Distribution</div>
+              <div className="card-sub">Coordinate-based job-location visualization across verified WGS84 lat/lng markers over India state boundaries</div>
             </div>
           </div>
           <IndiaCityMap cities={cities} selectedCity={selectedCity} onSelectCity={setSelectedCity} />

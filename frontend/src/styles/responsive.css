@@ -1,10 +1,10 @@
-/* Responsive Breakpoints (1440px, 1280px, 1024px, 768px, 430px, 375px) */
+/* Responsive & Motion Utilities — Dark Editorial Theme */
 
 .scroll-progress-bar {
   position: fixed;
   top: 0;
   left: 0;
-  height: 3px;
+  height: 2.5px;
   width: 100%;
   transform-origin: left center;
   background: var(--gradient-brand);
@@ -14,7 +14,7 @@
 }
 
 .gradient-text {
-  background: var(--gradient-brand);
+  background: linear-gradient(90deg, var(--color-iris) 0%, var(--color-ok) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -39,17 +39,34 @@
   opacity: 1;
 }
 
-/* Scroll Reveal Wrapper */
+/* GPU-composited Scroll Reveal Wrapper (transform + opacity ONLY = 60-120fps) */
 .reveal-block {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity var(--dur-card) var(--ease-out), transform var(--dur-card) var(--ease-out);
+  transition:
+    opacity 0.65s var(--ease-out),
+    transform 0.65s var(--ease-out);
   will-change: transform, opacity;
+}
+
+.reveal-up {
+  transform: translate3d(0, 26px, 0);
+}
+
+.reveal-left {
+  transform: translate3d(-24px, 0, 0);
+}
+
+.reveal-right {
+  transform: translate3d(24px, 0, 0);
+}
+
+.reveal-scale {
+  transform: scale(0.96) translate3d(0, 18px, 0);
 }
 
 .reveal-block.visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 /* Page Entrance Transition */
@@ -68,14 +85,14 @@
   }
 }
 
-/* Skeleton Loader */
+/* Dark Architectural Skeleton Loader */
 .skeleton-card {
   border-radius: var(--radius);
-  background: linear-gradient(110deg, #e5ebf3 25%, #f1f5fb 45%, #e5ebf3 65%);
+  border: 1px solid var(--color-line);
+  background: linear-gradient(110deg, #17171a 25%, #23232a 45%, #17171a 65%);
   background-size: 200% 100%;
   animation: skeleton-shimmer 1.6s ease-in-out infinite;
-  min-height: 150px;
-  box-shadow: var(--raised-sm);
+  min-height: 146px;
 }
 
 @keyframes skeleton-shimmer {
@@ -84,48 +101,11 @@
   }
 }
 
-/* Storytelling 5-Step Strip & Domain Horizontal Track */
-.story-steps {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.story-step-card {
-  background: var(--surface);
-  border-radius: 20px;
-  box-shadow: var(--raised-sm);
-  padding: 18px;
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
-}
-
-.story-step-card.active-step {
-  box-shadow: var(--inset);
-  border-top: 3px solid var(--blue);
-}
-
-.domain-scroll-strip {
-  display: flex;
-  gap: 16px;
-  overflow-x: auto;
-  padding: 8px 4px 18px;
-  scroll-snap-type: x proximity;
-}
-
-.domain-scroll-card {
-  flex: 0 0 240px;
-  scroll-snap-align: start;
-  background: var(--surface);
-  border-radius: 22px;
-  box-shadow: var(--raised-sm);
-  padding: 20px;
-}
-
-/* 3D Skill Universe Interactive Nodes */
+/* 3D Skill Universe Interactive Nodes (Dark Architectural Edition) */
 .universe-wrap {
   position: relative;
   width: 100%;
-  min-height: 460px;
+  min-height: 430px;
   display: grid;
   place-items: center;
   perspective: 1100px;
@@ -146,102 +126,63 @@
 
 .universe-node-btn {
   position: absolute;
-  border: 0;
-  padding: 7px 12px;
-  border-radius: 13px;
-  background: linear-gradient(145deg, #f8fbff, #dce4f2);
-  box-shadow: 7px 7px 15px #c4ccda, -6px -6px 14px #ffffff;
+  border: 1px solid var(--color-line);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(23, 23, 26, 0.92);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.55);
+  font-family: var(--font-mono);
   font-size: 11px;
-  font-weight: 700;
-  color: var(--ink);
+  font-weight: 500;
+  color: var(--color-bone);
   display: inline-flex;
   align-items: center;
   gap: 6px;
   cursor: pointer;
-  transition: transform 0.2s var(--ease-out), box-shadow 0.2s, color 0.2s;
+  transition: transform 0.22s var(--ease-out), border-color 0.2s, color 0.2s, background 0.2s;
   z-index: 4;
 }
 
 .universe-node-btn:hover,
 .universe-node-btn:focus-visible {
-  transform: scale(1.1) translateY(-3px);
-  color: var(--blue);
-  box-shadow: 10px 12px 20px #bfc8d8, -8px -8px 18px #ffffff;
+  transform: scale(1.08) translateY(-3px);
+  border-color: var(--color-iris);
+  color: var(--color-iris);
+  background: var(--color-raised);
 }
 
 .universe-hover-card {
   position: absolute;
-  bottom: 12px;
-  right: 12px;
+  bottom: 14px;
+  right: 14px;
   padding: 12px 16px;
-  border-radius: 16px;
-  background: linear-gradient(145deg, #f7faff, #e3e9f3);
-  box-shadow: var(--raised-sm);
+  border-radius: 10px;
+  background: rgba(23, 23, 26, 0.95);
+  border: 1px solid rgba(163, 156, 255, 0.4);
+  backdrop-filter: blur(10px);
+  color: var(--color-bone);
   font-size: 12px;
   max-width: 240px;
   z-index: 6;
 }
 
-.section-editorial {
-  margin-top: 20px;
-}
-
-.section-heading-xl {
-  font-family: var(--font-display);
-  font-size: var(--fs-section);
-  letter-spacing: -1.6px;
-  line-height: 1.1;
-  font-weight: 800;
-  margin: 4px 0 10px;
-}
-
-@media (max-width: 1280px) {
-  .story-steps {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 1024px) {
-  .story-steps {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 768px) {
   .universe-wrap {
-    min-height: 360px;
-  }
-  .story-steps {
-    grid-template-columns: 1fr;
+    min-height: 350px;
   }
 }
 
 @media (max-width: 600px) {
-  .hero {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
-  }
-  .hero > *,
-  .hero-content,
-  .eyebrow {
-    min-width: 0;
-    max-width: 100%;
-    white-space: normal;
-  }
-  .hero-compact .universe-wrap,
   .universe-wrap {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 12px;
     min-height: auto;
-    width: 100%;
-    max-width: 100%;
     overflow: hidden;
   }
   .universe-stage {
-    width: 100%;
-    max-width: 100%;
     height: 270px;
     min-height: 270px;
     overflow: hidden;
@@ -252,82 +193,29 @@
     transform: scale(0.7);
     transform-origin: center center;
   }
-  .universe-stage .universe-node-btn {
-    padding: 5px 9px;
-    font-size: 10.5px;
-  }
   .universe-insights {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
     width: 100%;
-    padding: 4px 2px 6px;
   }
   .universe-insights .float-label {
     position: static;
-    right: auto;
-    left: auto;
-    top: auto;
-    bottom: auto;
     white-space: normal;
-    width: 100%;
-    min-width: 0;
-    padding: 10px 12px;
   }
   .universe-hover-card {
     position: static;
-    bottom: auto;
-    right: auto;
-    margin: 4px auto 0;
     max-width: 100%;
     width: 100%;
   }
-}
-
-@media (max-width: 430px) {
-  .hero-title {
-    font-size: clamp(34px, 9vw, 44px);
-    letter-spacing: -1.4px;
+  .india-map-wrap {
+    min-height: auto;
   }
-}
-
-@media (max-width: 360px) {
-  .topbar {
-    gap: 8px;
-  }
-  .brand {
-    font-size: 16px;
-    gap: 8px;
-  }
-  .brand-mark {
-    width: 34px;
-    height: 34px;
-  }
-  .top-actions {
-    gap: 6px;
-  }
-  .icon-btn {
-    width: 36px;
-    height: 36px;
-  }
-  .hero .reveal-block {
-    opacity: 1;
-    transform: none;
-  }
-  .hero-title {
-    font-size: clamp(29px, 8.6vw, 36px);
-    letter-spacing: -1.1px;
-  }
-  .universe-stage {
-    height: 245px;
-    min-height: 245px;
-  }
-  .universe-stage .art-platform,
-  .universe-stage .orbital-scene {
-    transform: scale(0.6);
-  }
-  .universe-insights {
-    grid-template-columns: 1fr;
+  .india-map-tooltip {
+    position: static;
+    margin-top: 12px;
+    width: 100%;
+    min-width: 0;
   }
 }
 
